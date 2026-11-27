@@ -1,167 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-Hans">
   <head>
-      <script>
-  var _hmt = _hmt || []
-  ;(function() {
-    var hm = document.createElement('script')
-    hm.src = 'https://hm.baidu.com/hm.js?5a0acc897fd96474a2c8f4deac84611a'
-    var s = document.getElementsByTagName('script')[0]
-    s.parentNode.insertBefore(hm, s)
-  })()
-</script> 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="keywords" content="null" />
-    <meta name="description" content="" />
-    
-    <title>
-      CF346B - Welcome to sher-wu&#39;s home !
-    </title>
-    <link rel="manifest" href="/manifest.json" />
-    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CF346B | sher-wu</title>
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/huhu-archive.css">
   </head>
   <body>
-    
-    <div id="post-toc" class="animated hiddenToc hide">
-      <span class="title">Toc</span>
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#cf346b-lucky-common-subsequence"><span class="toc-text">CF346B Lucky Common Subsequence</span></a></li></ol>
-    </div>
-    
-    <div id="fixed-menu-wrap">
-      <span class="iconfont icon-sousuo search-box menu-reset"></span>
-      <span class="icon-toc menu-reset">Toc</span>
-      <span class="iconfont icon-arrowup menu-reset"></span>
-    </div>
-    <div id="fixed-menu">
-      <span class="iconfont icon-menu-"></span>
-    </div>
-    <div id="progress">
-      <div class="line"></div>
-    </div>
-    <div id="search-shade" class="animated hiddenSearch hide">
-      <div class="input-wrap">
-        <span class="iconfont icon-sousuo search-box"></span>
-        <input type="text" placeholder="Search" />
-        <span class="iconfont icon-close"></span>
-      </div>
-      <div class="search-result">
-        <div class="meta">
-          <span><b id="result-count">0</b> results found</span>
-          <img src="/images/logo.jpeg" />
-        </div>
-        <ul id="result-box"></ul>
-      </div>
-    </div>
-    <div id="menu-mask" class="animated hideMenuMask hide">
-      <span class="iconfont icon-close"></span>
-      <div class="nav">
-        
-        <a href="/" class="">
-          Home
-        </a>
-        
-        <a href="/archives" class="">
-          Archives
-        </a>
-        
-        <a href="/categories" class="">
-          Categories
-        </a>
-        
-        <a href="/tags" class="">
-          Tags
-        </a>
-        
-        <a href="/friends" class="">
-          Friends
-        </a>
-        
-        <a href="/about" class="">
-          About
-        </a>
-        
-      </div>
-    </div>
-    <div id="header">
+    <header id="header">
       <div class="intro">
-        <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
-        <div class="author">sher-wu</div>
+        <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
+        <span class="author">sher-wu</span>
       </div>
-      <div class="nav">
-        <span class="iconfont icon-menu menu-icon"></span>
-        <a href="#" class="search-box">
-          <span class="iconfont icon-sousuo"></span>
-        </a>
-      </div>
-    </div>
-    <div id="side" class="animated bounceInLeft">
-      <div class="shrink">
-        <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
-        <span class="iconfont icon-menu toggle-icon"></span>
-        <a href="#" class="search-box">
-          <span class="iconfont icon-sousuo"></span>
-        </a>
-      </div>
+      <details class="mobile-menu">
+        <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
+        <nav class="nav" aria-label="Mobile navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/">Search</a>
+        </nav>
+      </details>
+    </header>
+    <aside id="side" aria-label="Blog sidebar">
       <div class="magnify">
         <div class="about">
           <div class="author">sher-wu</div>
-          <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
+          <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
         </div>
-
-        <div class="nav">
-          
-          <a href="/" class="">
-            Home
-          </a>
-          
-          <a href="/archives" class="">
-            Archives
-          </a>
-          
-          <a href="/categories" class="">
-            Categories
-          </a>
-          
-          <a href="/tags" class="">
-            Tags
-          </a>
-          
-          <a href="/friends" class="">
-            Friends
-          </a>
-          
-          <a href="/about" class="">
-            About
-          </a>
-          
-          <a href="#" class="search-box">
-            <span class="iconfont icon-sousuo"></span>
-          </a>
-        </div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/">Search</a>
+        </nav>
         <div class="bottom">
           <div class="follow">
-            
-            <a href="https://github.com/sher-wu" target="_block">
-              <span class="iconfont icon-github"></span>
-            </a>
-            
-            <a href="http://wpa.qq.com/msgrd?v=3&amp;uin=425099035&amp;site=qq&amp;menu=yes" target="_block">
-              <span class="iconfont icon-QQ"></span>
-            </a>
-             
-            <a href="/atom.xml" target="_block">
-              <span class="iconfont icon-rss"></span>
-            </a>
-            
+            <a href="https://github.com/sher-wu" aria-label="GitHub"><span class="iconfont icon-github" aria-hidden="true"></span></a>
           </div>
         </div>
       </div>
-    </div>
+    </aside>
     <div id="container">
-      <div class="main animated bounceInRight delay-0.7s">
-        <article class="post-entry">
+      <div class="main">
+        <main id="main" class="site-main">
+<article class="post-entry">
     <div class="header">
       
       <div class="title">CF346B</div>
@@ -192,7 +79,7 @@
             <span>
                 
                   
-                    <a href="/tags/多维DP">多维DP</a>
+                    <a href="/tags/多维DP">Multidimensional DP</a>
                   
                 
                   
@@ -206,15 +93,16 @@
       <div>
       </div>
     </div>
-    <h1 id="cf346b-lucky-common-subsequence">CF346B Lucky Common Subsequence<a class="post-anchor" href="#cf346b-lucky-common-subsequence"></a></h1>
-<blockquote>
-<p>题意：<br>
-  找出字符串 <span class="math inline">\(s_1,s_2\)</span> 的不以 <span class="math inline">\(s_3\)</span> 为子串的最长公共子序列。（长度 <span class="math inline">\(\leq100\)</span> ）</p>
-</blockquote>
-<blockquote>
-<p>思路：<br>
-  如果是裸的找最长公共子序列(LCS)那么是KMP（其实这么短二维DP也行），但是若要加子串的条件的话，就应当使用DP了。可以通过DP去维护 <span class="math inline">\(s_1,s_2\)</span> 的公共子序列有多少的长度被 <span class="math inline">\(s_3\)</span> 匹配了，然后用KMP来找要是当前串不匹配 <span class="math inline">\(s_3\)</span> 了的话上一个位置是在哪里。    <span class="math inline">\(dp[i][j][k]\)</span> 表示 <span class="math inline">\(s_1\)</span> 前 <span class="math inline">\(i\)</span> 位 <span class="math inline">\(s_2\)</span> 前 <span class="math inline">\(j\)</span> 位的合条件的最长公共子序列长度是多少，此时已经匹配了 <span class="math inline">\(s_3\)</span> 的前 <span class="math inline">\(k\)</span> 位。（如果 <span class="math inline">\(k=len3\)</span> 的，那该方案就要被舍弃掉啦）   关于KMP估计下周要找道裸题做做。感觉找不出好几个模板的差异，导致用起来出了差错。</p>
-</blockquote>
+    <details class="post-toc"><summary>Contents</summary><ol><li><a href="#problem">Problem</a></li><li><a href="#approach">Approach</a></li><li><a href="#complexity">Complexity</a></li><li><a href="#code">Code</a></li></ol></details>
+    <h1 id="cf346b-lucky-common-subsequence">CF346B Lucky Common Subsequence<a class="post-anchor" href="#cf346b-lucky-common-subsequence" aria-label="Link to this section"></a></h1>
+<h2 id="problem">Problem</h2>
+<p>给定字符串 <span class="math inline">\(s_1,s_2,s_3\)</span>，求 <span class="math inline">\(s_1\)</span> 和 <span class="math inline">\(s_2\)</span> 的最长公共子序列，要求该子序列不包含 <span class="math inline">\(s_3\)</span> 作为连续子串。三个字符串的长度均不超过 100。</p>
+<h2 id="approach">Approach</h2>
+<p>在最长公共子序列的二维 DP 上多加一个 KMP 状态。<span class="math inline">\(dp[i][j][k]\)</span> 表示考虑前两个字符串各自的前 <span class="math inline">\(i,j\)</span> 个字符，且当前子序列后缀与 <span class="math inline">\(s_3\)</span> 前缀匹配长度为 <span class="math inline">\(k\)</span> 时，能得到的最长长度。</p>
+<p>可以跳过任一字符串的下一个字符；若两个字符相同，也可以把它接到子序列末尾，用 KMP 的前缀函数更新匹配长度。若匹配达到 <span class="math inline">\(|s_3|\)</span>，就不再从该状态转移。记录前驱即可还原答案。</p>
+<h2 id="complexity">Complexity</h2>
+<p>设三个字符串的长度分别为 <span class="math inline">\(n,m,k\)</span>。现有代码在转移时逐步回退，最坏时间上界为 <span class="math inline">\(O(nmk^2)\)</span>，DP 和前驱表的空间复杂度为 <span class="math inline">\(O(nmk)\)</span>。</p>
+<h2 id="code">Code</h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> maxn = <span class="hljs-number">105</span>;
@@ -305,8 +193,20 @@
 
 
   
-    <div class="post-reward">
-    <div id="reward-button">打赏</div>
+  <div class="post-copyright">
+    <div class="auth">
+      本文作者：<a href="/">sher-wu</a>
+    </div>
+    <div class="link">
+      永久链接：<a href="https://sher-wu.github.io/2020/02/01/CF346B/">https://sher-wu.github.io/2020/02/01/CF346B/</a>
+    </div>
+    <div class="declare">
+      版权声明：本文首发于<a href="/">sher-wu</a>的博客，转载请注明出处！
+    </div>
+  </div>
+
+    <details class="post-reward">
+    <summary>Support this archive</summary>
       <div id="qr">
         <div class="wrap">
             
@@ -323,8 +223,8 @@
             
         </div>
       </div>
-    </div>
-  
+    </details>
+
   <div class="post-guide">
     <div class="item left">
         
@@ -337,33 +237,17 @@
         
     </div>
   </div>
-
-  
-
-  <div class="post-copyright">
-    <div class="auth">
-      本文作者：<a href="/">sher-wu</a>
-    </div>
-    <div class="link">
-      永久链接：<a href="/2020/02/01/CF346B/">http://sher-wu.github.io/2020/02/01/CF346B/</a>
-    </div>
-    <div class="declare">
-      版权声明：本文首发于<a href="/">sher-wu</a>的博客，转载请注明出处！
-    </div>
-  </div>
-
-  <div id="comment"></div>
-
-  
-  
 </article>
-        <footer>
-          <div class="copyright">
-            ©2020
-            <a href="http://sher-wu.github.io">sher-wu</a> Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> |
-            <a href="https://github.com/shixiaohu2206/hexo-theme-huhu" target="_blank" rel="noopener">hexo-theme-huhu</a>
-          </div>
-          
+        </main>
+        <footer class="archive-footer">
+          <div class="copyright">© 2020 <a href="/">sher-wu</a> · Powered by <a href="https://hexo.io/">Hexo</a> | <a href="https://github.com/shixiaohu2206/hexo-theme-huhu">hexo-theme-huhu</a></div>
+          <nav class="site-links" aria-label="More indexes">
+            <a href="/archives/">Archives</a>
+            <a href="/categories/">Categories</a>
+            <a href="/tags/">Tags</a>
+            <a href="/friends/">Friends</a>
+            <a href="https://github.com/sher-wu">GitHub</a>
+          </nav>
         </footer>
       </div>
     </div>
@@ -382,48 +266,5 @@
     });
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML"></script>
-</body>
-  
+  </body>
 </html>
-<script type="text/javascript">
-                  window.HUHU_CONFIG = JSON.parse("{\"share\":[\"weibo\",\"weixin\",\"qqkongjian\",\"QQ\",\"douban\",\"facebook\",\"twitter\",\"google\"],\"service_worker\":{\"open\":false},\"baidu_tongji\":{\"site_from\":\"2019/11/11\",\"site_id\":\"\",\"access_token\":\"21.434ad27effea7b2f85bd99ab37c48765.2592000.1578677609.2685265557-18003697\"}}")
-                </script> <script type="text/javascript">window.addEventListener('load', function() {
-    
-    window.loadJs = function(d, m, a) {
-      var c = document.getElementsByTagName('head')[0] || document.head || document.documentElement
-      var b = document.createElement('script')
-      b.defer = true
-      b.setAttribute('type', 'text/javascript')
-      b.setAttribute('charset', 'UTF-8')
-      b.setAttribute('async', 'true')
-      b.setAttribute('src', d)
-      m && b.setAttribute('data-main', '/scripts/app-built')
-      if (typeof a === 'function') {
-        if (window.attachEvent) {
-          b.onreadystatechange = function() {
-            var e = b.readyState
-            if (e === 'loaded' || e === 'complete') {
-              b.onreadystatechange = null
-              a()
-            }
-          }
-        } else {
-          b.onload = a
-        }
-      }
-      c.appendChild(b)
-    }
-    window.loadJs && window.loadJs('https://cdn.bootcss.com/require.js/2.3.6/require.min.js', true, function() {require.config({"paths":{"util":"util","share":"share","search":"search","registerSW":"registerSW","valine":"cdn/Valine.min","av":["https://cdn.jsdelivr.net/npm/leancloud-storage/dist/av-min"],"pjax":["https://cdn.bootcss.com/jquery.pjax/2.0.1/jquery.pjax.min"],"jquery":["https://cdn.bootcss.com/jquery/3.4.1/jquery.min"],"confirm":["https://cdn.bootcss.com/jquery-confirm/3.3.4/jquery-confirm.min"],"fancybox":["https://cdn.bootcss.com/fancybox/3.5.7/jquery.fancybox.min"],"chart":["https://cdn.bootcss.com/Chart.js/2.8.0-rc.1/Chart.bundle.min"]},"map":{"*":{"css":"https://cdn.bootcss.com/require-css/0.1.10/css.min.js"}},"shim":{"fancybox":{"deps":["css!https://cdn.bootcss.com/fancybox/3.5.7/jquery.fancybox.min.css"]},"confirm":{"deps":["css!https://cdn.bootcss.com/jquery-confirm/3.3.4/jquery-confirm.min.css"]},"chart":{"deps":["css!https://cdn.bootcss.com/Chart.js/2.8.0-rc.1/Chart.min.css"]}},"waitSeconds":3})})
-  })</script> <script type="text/javascript">
-                  ;(function() {
-                    var bp = document.createElement('script')
-                    var curProtocol = window.location.protocol.split(':')[0]
-                    if (curProtocol === 'https') {
-                      bp.src = 'https://zz.bdstatic.com/linksubmit/push.js'
-                    } else {
-                      bp.src = 'http://push.zhanzhang.baidu.com/push.js'
-                    }
-                    var s = document.getElementsByTagName('script')[0]
-                    s.parentNode.insertBefore(bp, s)
-                  })()
-                </script> 

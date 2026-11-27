@@ -1,638 +1,92 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-      <script>
-  var _hmt = _hmt || []
-  ;(function() {
-    var hm = document.createElement('script')
-    hm.src = 'https://hm.baidu.com/hm.js?5a0acc897fd96474a2c8f4deac84611a'
-    var s = document.getElementsByTagName('script')[0]
-    s.parentNode.insertBefore(hm, s)
-  })()
-</script> 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="keywords" content="null" />
-    <meta name="description" content="" />
-    
-    <title>
-      Tags - Welcome to sher-wu&#39;s home !
-    </title>
-    <link rel="manifest" href="/manifest.json" />
-    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tags | sher-wu</title>
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/huhu-archive.css">
   </head>
   <body>
-    
-    <div id="fixed-menu-wrap">
-      <span class="iconfont icon-sousuo search-box menu-reset"></span>
-      <span class="icon-toc menu-reset">Toc</span>
-      <span class="iconfont icon-arrowup menu-reset"></span>
-    </div>
-    <div id="fixed-menu">
-      <span class="iconfont icon-menu-"></span>
-    </div>
-    <div id="progress">
-      <div class="line"></div>
-    </div>
-    <div id="search-shade" class="animated hiddenSearch hide">
-      <div class="input-wrap">
-        <span class="iconfont icon-sousuo search-box"></span>
-        <input type="text" placeholder="Search" />
-        <span class="iconfont icon-close"></span>
-      </div>
-      <div class="search-result">
-        <div class="meta">
-          <span><b id="result-count">0</b> results found</span>
-          <img src="/images/logo.jpeg" />
-        </div>
-        <ul id="result-box"></ul>
-      </div>
-    </div>
-    <div id="menu-mask" class="animated hideMenuMask hide">
-      <span class="iconfont icon-close"></span>
-      <div class="nav">
-        
-        <a href="/" class="">
-          Home
-        </a>
-        
-        <a href="/archives" class="">
-          Archives
-        </a>
-        
-        <a href="/categories" class="">
-          Categories
-        </a>
-        
-        <a href="/tags" class="current">
-          Tags
-        </a>
-        
-        <a href="/friends" class="">
-          Friends
-        </a>
-        
-        <a href="/about" class="">
-          About
-        </a>
-        
-      </div>
-    </div>
-    <div id="header">
+    <header id="header">
       <div class="intro">
-        <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
-        <div class="author">sher-wu</div>
+        <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
+        <span class="author">sher-wu</span>
       </div>
-      <div class="nav">
-        <span class="iconfont icon-menu menu-icon"></span>
-        <a href="#" class="search-box">
-          <span class="iconfont icon-sousuo"></span>
-        </a>
-      </div>
-    </div>
-    <div id="side" class="animated bounceInLeft">
-      <div class="shrink">
-        <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
-        <span class="iconfont icon-menu toggle-icon"></span>
-        <a href="#" class="search-box">
-          <span class="iconfont icon-sousuo"></span>
-        </a>
-      </div>
+      <details class="mobile-menu">
+        <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
+        <nav class="nav" aria-label="Mobile navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/">Search</a>
+        </nav>
+      </details>
+    </header>
+    <aside id="side" aria-label="Blog sidebar">
       <div class="magnify">
         <div class="about">
           <div class="author">sher-wu</div>
-          <a href="/" class="logo" style="background-image: url('/images/logo.jpeg')"></a>
+          <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
         </div>
-
-        <div class="nav">
-          
-          <a href="/" class="">
-            Home
-          </a>
-          
-          <a href="/archives" class="">
-            Archives
-          </a>
-          
-          <a href="/categories" class="">
-            Categories
-          </a>
-          
-          <a href="/tags" class="current">
-            Tags
-          </a>
-          
-          <a href="/friends" class="">
-            Friends
-          </a>
-          
-          <a href="/about" class="">
-            About
-          </a>
-          
-          <a href="#" class="search-box">
-            <span class="iconfont icon-sousuo"></span>
-          </a>
-        </div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/">Search</a>
+        </nav>
         <div class="bottom">
           <div class="follow">
-            
-            <a href="https://github.com/sher-wu" target="_block">
-              <span class="iconfont icon-github"></span>
-            </a>
-            
-            <a href="http://wpa.qq.com/msgrd?v=3&amp;uin=425099035&amp;site=qq&amp;menu=yes" target="_block">
-              <span class="iconfont icon-QQ"></span>
-            </a>
-             
-            <a href="/atom.xml" target="_block">
-              <span class="iconfont icon-rss"></span>
-            </a>
-            
+            <a href="https://github.com/sher-wu" aria-label="GitHub"><span class="iconfont icon-github" aria-hidden="true"></span></a>
           </div>
         </div>
       </div>
-    </div>
+    </aside>
     <div id="container">
-      <div class="main animated bounceInRight delay-0.7s">
-        <div id="tags">
-  <div class="title">
-    Tags
-  </div>
-
-  
-  <div class="list">
-     
-    <li class="网络流 active">
-      <span>网络流<sup>1</sup></span>
-    </li>
-      
-    <li class="线段树合并 ">
-      <span>线段树合并<sup>1</sup></span>
-    </li>
-      
-    <li class="线段树 ">
-      <span>线段树<sup>2</sup></span>
-    </li>
-      
-    <li class="栈 ">
-      <span>栈<sup>1</sup></span>
-    </li>
-      
-    <li class="费用流 ">
-      <span>费用流<sup>4</sup></span>
-    </li>
-      
-    <li class="多维DP ">
-      <span>多维DP<sup>3</sup></span>
-    </li>
-      
-    <li class="KMP ">
-      <span>KMP<sup>1</sup></span>
-    </li>
-      
-    <li class="贪心 ">
-      <span>贪心<sup>1</sup></span>
-    </li>
-      
-    <li class="构造 ">
-      <span>构造<sup>2</sup></span>
-    </li>
-      
-    <li class="无源汇可行流 ">
-      <span>无源汇可行流<sup>1</sup></span>
-    </li>
-      
-    <li class="离散化 ">
-      <span>离散化<sup>1</sup></span>
-    </li>
-      
-    <li class="搜索 ">
-      <span>搜索<sup>1</sup></span>
-    </li>
-      
-    <li class="DFS ">
-      <span>DFS<sup>1</sup></span>
-    </li>
-      
-    <li class="分治 ">
-      <span>分治<sup>1</sup></span>
-    </li>
-      
-    <li class="计数排序 ">
-      <span>计数排序<sup>1</sup></span>
-    </li>
-      
-    <li class="Introduct ">
-      <span>Introduct<sup>1</sup></span>
-    </li>
-      
-    <li class="模拟 ">
-      <span>模拟<sup>1</sup></span>
-    </li>
-      
-    <li class="树上差分 ">
-      <span>树上差分<sup>1</sup></span>
-    </li>
-      
-    <li class="DP ">
-      <span>DP<sup>1</sup></span>
-    </li>
-      
-    <li class="组合概率 ">
-      <span>组合概率<sup>1</sup></span>
-    </li>
-      
-    <li class="位运算 ">
-      <span>位运算<sup>1</sup></span>
-    </li>
-      
-    <li class="权值线段树 ">
-      <span>权值线段树<sup>1</sup></span>
-    </li>
-      
-    <li class="K小值 ">
-      <span>K小值<sup>1</sup></span>
-    </li>
-     
-  </div>
-  
-  <div class="post-wrap">
-     
-    <div class="post 网络流 active">
-      
-      <li>
-        <a href="/2019/12/20/2015%E5%8C%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9BD/" title="2015北京区域赛D">
-          <span>2019/12/20</span>
-          <span>2015北京区域赛D</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 线段树合并 ">
-      
-      <li>
-        <a href="/2019/12/06/BZOJ4756/" title="BZOJ4756">
-          <span>2019/12/06</span>
-          <span>BZOJ4756</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 线段树 ">
-      
-      <li>
-        <a href="/2019/11/24/CF558E/" title="CF558E">
-          <span>2019/11/24</span>
-          <span>CF558E</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2019/12/06/BZOJ4756/" title="BZOJ4756">
-          <span>2019/12/06</span>
-          <span>BZOJ4756</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 栈 ">
-      
-      <li>
-        <a href="/2019/12/06/BZOJ4756/" title="BZOJ4756">
-          <span>2019/12/06</span>
-          <span>BZOJ4756</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 费用流 ">
-      
-      <li>
-        <a href="/2019/11/26/BZOJ2879/" title="BZOJ2879">
-          <span>2019/11/26</span>
-          <span>BZOJ2879</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2019/11/27/BZOJ1070/" title="BZOJ1070">
-          <span>2019/11/27</span>
-          <span>BZOJ1070</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2019/12/19/CF1264E/" title="CF1264E">
-          <span>2019/12/19</span>
-          <span>CF1264E</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2019/12/22/CCF201812-5/" title="CCF201812-5">
-          <span>2019/12/22</span>
-          <span>CCF201812-5</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 多维DP ">
-      
-      <li>
-        <a href="/2019/12/19/CF1272F/" title="CF1272F">
-          <span>2019/12/19</span>
-          <span>CF1272F</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2020/02/01/CF346B/" title="CF346B">
-          <span>2020/02/01</span>
-          <span>CF346B</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2020/02/02/CF167B/" title="CF167B">
-          <span>2020/02/02</span>
-          <span>CF167B</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post KMP ">
-      
-      <li>
-        <a href="/2020/02/01/CF346B/" title="CF346B">
-          <span>2020/02/01</span>
-          <span>CF346B</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 贪心 ">
-      
-      <li>
-        <a href="/2019/11/14/CF1041E/" title="CF1041E">
-          <span>2019/11/14</span>
-          <span>CF1041E</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 构造 ">
-      
-      <li>
-        <a href="/2019/11/14/CF1041E/" title="CF1041E">
-          <span>2019/11/14</span>
-          <span>CF1041E</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/2019/11/23/CF1174D/" title="CF1174D">
-          <span>2019/11/23</span>
-          <span>CF1174D</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 无源汇可行流 ">
-      
-      <li>
-        <a href="/2019/12/22/CCF201812-5/" title="CCF201812-5">
-          <span>2019/12/22</span>
-          <span>CCF201812-5</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 离散化 ">
-      
-      <li>
-        <a href="/2019/11/17/CF1119D/" title="CF1119D">
-          <span>2019/11/17</span>
-          <span>CF1119D</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 搜索 ">
-      
-      <li>
-        <a href="/2019/11/17/CF1119D/" title="CF1119D">
-          <span>2019/11/17</span>
-          <span>CF1119D</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post DFS ">
-      
-      <li>
-        <a href="/2019/11/18/GYM101915K/" title="GYM101915K">
-          <span>2019/11/18</span>
-          <span>GYM101915K</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 分治 ">
-      
-      <li>
-        <a href="/2019/11/18/GYM101915K/" title="GYM101915K">
-          <span>2019/11/18</span>
-          <span>GYM101915K</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 计数排序 ">
-      
-      <li>
-        <a href="/2019/11/24/CF558E/" title="CF558E">
-          <span>2019/11/24</span>
-          <span>CF558E</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post Introduct ">
-      
-      <li>
-        <a href="/2019/11/11/Hello%20World/" title="Hello World">
-          <span>2019/11/11</span>
-          <span>Hello World</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 模拟 ">
-      
-      <li>
-        <a href="/2019/11/13/PTA-L1-64/" title="PTA-L1-64">
-          <span>2019/11/13</span>
-          <span>PTA-L1-64</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 树上差分 ">
-      
-      <li>
-        <a href="/2019/12/10/P3128/" title="P3128">
-          <span>2019/12/10</span>
-          <span>P3128</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post DP ">
-      
-      <li>
-        <a href="/2019/11/15/PTA-L3-20/" title="PTA-L3-20">
-          <span>2019/11/15</span>
-          <span>PTA-L3-20</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 组合概率 ">
-      
-      <li>
-        <a href="/2019/11/28/UVA11637/" title="UVA11637">
-          <span>2019/11/28</span>
-          <span>UVA11637</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 位运算 ">
-      
-      <li>
-        <a href="/2019/11/23/CF1174D/" title="CF1174D">
-          <span>2019/11/23</span>
-          <span>CF1174D</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post 权值线段树 ">
-      
-      <li>
-        <a href="/2019/11/25/HDU6464/" title="HDU6464">
-          <span>2019/11/25</span>
-          <span>HDU6464</span>
-        </a>
-      </li>
-      
-    </div>
-      
-    <div class="post K小值 ">
-      
-      <li>
-        <a href="/2019/11/25/HDU6464/" title="HDU6464">
-          <span>2019/11/25</span>
-          <span>HDU6464</span>
-        </a>
-      </li>
-      
-    </div>
-     
-  </div>
-   
-</div>
-
-        <footer>
-          <div class="copyright">
-            ©2020
-            <a href="http://sher-wu.github.io">sher-wu</a> Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> |
-            <a href="https://github.com/shixiaohu2206/hexo-theme-huhu" target="_blank" rel="noopener">hexo-theme-huhu</a>
-          </div>
-          
+      <div class="main">
+        <main id="main" class="site-main">
+      <h1>Tags</h1>
+      <ul class="index-list">
+        <li><a href="/tags/%E4%B8%89%E7%BB%B4DP/">3D Dynamic Programming</a><small>0</small></li>
+        <li><a href="/tags/%E4%BD%8D%E8%BF%90%E7%AE%97/">Bitwise Operations</a><small>1</small></li>
+        <li><a href="/tags/%E7%BB%84%E5%90%88%E6%A6%82%E7%8E%87/">Combinatorial Probability</a><small>1</small></li>
+        <li><a href="/tags/%E6%9E%84%E9%80%A0/">Construction</a><small>2</small></li>
+        <li><a href="/tags/%E7%A6%BB%E6%95%A3%E5%8C%96/">Coordinate Compression</a><small>1</small></li>
+        <li><a href="/tags/%E8%AE%A1%E6%95%B0%E6%8E%92%E5%BA%8F/">Counting Sort</a><small>1</small></li>
+        <li><a href="/tags/DFS/">DFS</a><small>1</small></li>
+        <li><a href="/tags/%E5%88%86%E6%B2%BB/">Divide and Conquer</a><small>1</small></li>
+        <li><a href="/tags/DP/">Dynamic Programming</a><small>1</small></li>
+        <li><a href="/tags/%E6%97%A0%E6%BA%90%E6%B1%87%E5%8F%AF%E8%A1%8C%E6%B5%81/">Feasible Circulation</a><small>1</small></li>
+        <li><a href="/tags/%E8%B4%AA%E5%BF%83/">Greedy</a><small>1</small></li>
+        <li><a href="/tags/Introduct/">Introduction</a><small>1</small></li>
+        <li><a href="/tags/KMP/">KMP</a><small>1</small></li>
+        <li><a href="/tags/K%E5%B0%8F%E5%80%BC/">Kth Smallest</a><small>1</small></li>
+        <li><a href="/tags/%E8%B4%B9%E7%94%A8%E6%B5%81/">Min-Cost Flow</a><small>4</small></li>
+        <li><a href="/tags/%E5%A4%9A%E7%BB%B4DP/">Multidimensional DP</a><small>3</small></li>
+        <li><a href="/tags/%E7%BD%91%E7%BB%9C%E6%B5%81/">Network Flow</a><small>1</small></li>
+        <li><a href="/tags/%E6%90%9C%E7%B4%A2/">Search</a><small>1</small></li>
+        <li><a href="/tags/%E7%BA%BF%E6%AE%B5%E6%A0%91/">Segment Tree</a><small>2</small></li>
+        <li><a href="/tags/%E7%BA%BF%E6%AE%B5%E6%A0%91%E5%90%88%E5%B9%B6/">Segment Tree Merging</a><small>1</small></li>
+        <li><a href="/tags/%E6%A8%A1%E6%8B%9F/">Simulation</a><small>1</small></li>
+        <li><a href="/tags/%E6%A0%88/">Stack</a><small>1</small></li>
+        <li><a href="/tags/%E6%A0%91%E4%B8%8A%E5%B7%AE%E5%88%86/">Tree Difference</a><small>1</small></li>
+        <li><a href="/tags/%E6%9D%83%E5%80%BC%E7%BA%BF%E6%AE%B5%E6%A0%91/">Value-Domain Segment Tree</a><small>1</small></li>
+      </ul>
+        </main>
+        <footer class="archive-footer">
+          <div class="copyright">© 2020 <a href="/">sher-wu</a> · Powered by <a href="https://hexo.io/">Hexo</a> | <a href="https://github.com/shixiaohu2206/hexo-theme-huhu">hexo-theme-huhu</a></div>
+          <nav class="site-links" aria-label="More indexes">
+            <a href="/archives/">Archives</a>
+            <a href="/categories/">Categories</a>
+            <a href="/tags/" aria-current="page">Tags</a>
+            <a href="/friends/">Friends</a>
+            <a href="https://github.com/sher-wu">GitHub</a>
+          </nav>
         </footer>
       </div>
     </div>
-  <script type="text/x-mathjax-config">
-    MathJax.Hub.Config({
-        tex2jax: {
-            inlineMath: [ ["$","$"], ["\\(","\\)"] ],
-            skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
-            processEscapes: true
-        }
-    });
-    MathJax.Hub.Queue(function() {
-        var all = MathJax.Hub.getAllJax();
-        for (var i = 0; i < all.length; ++i)
-            all[i].SourceElement().parentNode.className += ' has-jax';
-    });
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML"></script>
-</body>
-  
+  </body>
 </html>
-<script type="text/javascript">
-                  window.HUHU_CONFIG = JSON.parse("{\"share\":[\"weibo\",\"weixin\",\"qqkongjian\",\"QQ\",\"douban\",\"facebook\",\"twitter\",\"google\"],\"service_worker\":{\"open\":false},\"baidu_tongji\":{\"site_from\":\"2019/11/11\",\"site_id\":\"\",\"access_token\":\"21.434ad27effea7b2f85bd99ab37c48765.2592000.1578677609.2685265557-18003697\"}}")
-                </script> <script type="text/javascript">window.addEventListener('load', function() {
-    
-    window.loadJs = function(d, m, a) {
-      var c = document.getElementsByTagName('head')[0] || document.head || document.documentElement
-      var b = document.createElement('script')
-      b.defer = true
-      b.setAttribute('type', 'text/javascript')
-      b.setAttribute('charset', 'UTF-8')
-      b.setAttribute('async', 'true')
-      b.setAttribute('src', d)
-      m && b.setAttribute('data-main', '/scripts/app-built')
-      if (typeof a === 'function') {
-        if (window.attachEvent) {
-          b.onreadystatechange = function() {
-            var e = b.readyState
-            if (e === 'loaded' || e === 'complete') {
-              b.onreadystatechange = null
-              a()
-            }
-          }
-        } else {
-          b.onload = a
-        }
-      }
-      c.appendChild(b)
-    }
-    window.loadJs && window.loadJs('https://cdn.bootcss.com/require.js/2.3.6/require.min.js', true, function() {require.config({"paths":{"util":"util","share":"share","search":"search","registerSW":"registerSW","valine":"cdn/Valine.min","av":["https://cdn.jsdelivr.net/npm/leancloud-storage/dist/av-min"],"pjax":["https://cdn.bootcss.com/jquery.pjax/2.0.1/jquery.pjax.min"],"jquery":["https://cdn.bootcss.com/jquery/3.4.1/jquery.min"],"confirm":["https://cdn.bootcss.com/jquery-confirm/3.3.4/jquery-confirm.min"],"fancybox":["https://cdn.bootcss.com/fancybox/3.5.7/jquery.fancybox.min"],"chart":["https://cdn.bootcss.com/Chart.js/2.8.0-rc.1/Chart.bundle.min"]},"map":{"*":{"css":"https://cdn.bootcss.com/require-css/0.1.10/css.min.js"}},"shim":{"fancybox":{"deps":["css!https://cdn.bootcss.com/fancybox/3.5.7/jquery.fancybox.min.css"]},"confirm":{"deps":["css!https://cdn.bootcss.com/jquery-confirm/3.3.4/jquery-confirm.min.css"]},"chart":{"deps":["css!https://cdn.bootcss.com/Chart.js/2.8.0-rc.1/Chart.min.css"]}},"waitSeconds":3})})
-  })</script> <script type="text/javascript">
-                  ;(function() {
-                    var bp = document.createElement('script')
-                    var curProtocol = window.location.protocol.split(':')[0]
-                    if (curProtocol === 'https') {
-                      bp.src = 'https://zz.bdstatic.com/linksubmit/push.js'
-                    } else {
-                      bp.src = 'http://push.zhanzhang.baidu.com/push.js'
-                    }
-                    var s = document.getElementsByTagName('script')[0]
-                    s.parentNode.insertBefore(bp, s)
-                  })()
-                </script> 

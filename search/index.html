@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search | sher-wu</title>
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/huhu-archive.css">
+  </head>
+  <body>
+    <header id="header">
+      <div class="intro">
+        <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
+        <span class="author">sher-wu</span>
+      </div>
+      <details class="mobile-menu">
+        <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
+        <nav class="nav" aria-label="Mobile navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/" class="current" aria-current="page">Search</a>
+        </nav>
+      </details>
+    </header>
+    <aside id="side" aria-label="Blog sidebar">
+      <div class="magnify">
+        <div class="about">
+          <div class="author">sher-wu</div>
+          <a href="/" class="logo" aria-label="Home" style="background-image: url('/images/logo.jpeg')"></a>
+        </div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/writeups/">Writeups</a>
+          <a href="/reports/">Reports</a>
+          <a href="/about/">About</a>
+          <a href="/search/" class="current" aria-current="page">Search</a>
+        </nav>
+        <div class="bottom">
+          <div class="follow">
+            <a href="https://github.com/sher-wu" aria-label="GitHub"><span class="iconfont icon-github" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div id="container">
+      <div class="main">
+        <main id="main" class="site-main">
+      <h1>Search</h1>
+      <form class="search-form" role="search">
+        <label for="archive-query">Search by title, tag, or text</label>
+        <input id="archive-query" name="q" type="search" placeholder="CF346B, KMP, or 周报">
+      </form>
+      <p id="search-summary" class="search-summary" role="status">Loading the search index…</p>
+      <ul id="search-results" class="index-list"></ul>
+      <noscript>Search requires JavaScript. <a href="/archives/">Browse the archives instead</a>.</noscript>
+      <script type="module" src="/scripts/archive-search.js"></script>
+        </main>
+        <footer class="archive-footer">
+          <div class="copyright">© 2020 <a href="/">sher-wu</a> · Powered by <a href="https://hexo.io/">Hexo</a> | <a href="https://github.com/shixiaohu2206/hexo-theme-huhu">hexo-theme-huhu</a></div>
+          <nav class="site-links" aria-label="More indexes">
+            <a href="/archives/">Archives</a>
+            <a href="/categories/">Categories</a>
+            <a href="/tags/">Tags</a>
+            <a href="/friends/">Friends</a>
+            <a href="https://github.com/sher-wu">GitHub</a>
+          </nav>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
