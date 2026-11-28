@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">20191208-题解1</div>
+      <h1 class="title" id="华为杯大连理工大学第12届大学生程序设计大赛题解">"华为杯"大连理工大学第12届大学生程序设计大赛题解<a class="post-anchor" href="#华为杯大连理工大学第12届大学生程序设计大赛题解" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -78,25 +78,43 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#华为杯大连理工大学第12届大学生程序设计大赛题解"><span class="toc-text">&quot;华为杯&quot;大连理工大学第12届大学生程序设计大赛题解</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#a.-字符三角形"><span class="toc-text">A. 字符三角形</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#n.-蓝桥杯爆零"><span class="toc-text">N. 蓝桥杯！爆零！</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#m.-后缀自动机求回旋字符串"><span class="toc-text">M. 后缀自动机求回旋字符串</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#h.-自定义排序"><span class="toc-text">H. 自定义排序</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#d.-爱在公元前"><span class="toc-text">D. 爱在公元前</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#i.-oj的反作弊系统"><span class="toc-text">I. OJ的反作弊系统</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#c.-耀宗学长的图像处理课本"><span class="toc-text">C. 耀宗学长的图像处理课本</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#k.-取模运算"><span class="toc-text">K. 取模运算</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#f.-菜鸟工程师的分子划分"><span class="toc-text">F. 菜鸟工程师的分子划分</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#l.-七星堆六朝墓群"><span class="toc-text">L. 七星堆六朝墓群</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#b.-立方和"><span class="toc-text">B. 立方和</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#g.-牙签自动机"><span class="toc-text">G. 牙签自动机</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#e.-膜法项链-easy-version"><span class="toc-text">E. 膜法项链 Easy Version</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#e.-膜法项链-hard-version"><span class="toc-text">E. 膜法项链 Hard Version</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#j.-更强的未来道具fg-c193-easy-version"><span class="toc-text">J. 更强的未来道具FG-C193 Easy Version</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#j.-更强的未来道具fg-c193-hard-version"><span class="toc-text">J. 更强的未来道具FG-C193 Hard Version</span></a></li></ol></li></ol></li></ol></details>
-    <h1 id="华为杯大连理工大学第12届大学生程序设计大赛题解">"华为杯"大连理工大学第12届大学生程序设计大赛题解<a class="post-anchor" href="#华为杯大连理工大学第12届大学生程序设计大赛题解" aria-label="Link to this section"></a></h1>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#a.-字符三角形">A. 字符三角形</a><ol><li><a href="#a.-字符三角形-approach">Approach</a></li></ol></li>
+        <li><a href="#n.-蓝桥杯爆零">N. 蓝桥杯！爆零！</a><ol><li><a href="#n.-蓝桥杯爆零-approach">Approach</a></li><li><a href="#n.-蓝桥杯爆零-code">Code</a></li></ol></li>
+        <li><a href="#m.-后缀自动机求回旋字符串">M. 后缀自动机求回旋字符串</a><ol><li><a href="#m.-后缀自动机求回旋字符串-approach">Approach</a></li><li><a href="#m.-后缀自动机求回旋字符串-code">Code</a></li></ol></li>
+        <li><a href="#h.-自定义排序">H. 自定义排序</a><ol><li><a href="#h.-自定义排序-approach">Approach</a></li><li><a href="#h.-自定义排序-code">Code</a></li></ol></li>
+        <li><a href="#d.-爱在公元前">D. 爱在公元前</a><ol><li><a href="#d.-爱在公元前-approach">Approach</a></li><li><a href="#d.-爱在公元前-code">Code</a></li></ol></li>
+        <li><a href="#i.-oj的反作弊系统">I. OJ的反作弊系统</a><ol><li><a href="#i.-oj的反作弊系统-approach">Approach</a></li><li><a href="#i.-oj的反作弊系统-code">Code</a></li></ol></li>
+        <li><a href="#c.-耀宗学长的图像处理课本">C. 耀宗学长的图像处理课本</a><ol><li><a href="#c.-耀宗学长的图像处理课本-approach">Approach</a></li><li><a href="#c.-耀宗学长的图像处理课本-code">Code</a></li></ol></li>
+        <li><a href="#k.-取模运算">K. 取模运算</a><ol><li><a href="#k.-取模运算-approach">Approach</a></li><li><a href="#k.-取模运算-complexity">Complexity</a></li><li><a href="#k.-取模运算-code">Code</a></li></ol></li>
+        <li><a href="#f.-菜鸟工程师的分子划分">F. 菜鸟工程师的分子划分</a><ol><li><a href="#f.-菜鸟工程师的分子划分-problem">Problem</a></li><li><a href="#f.-菜鸟工程师的分子划分-approach">Approach</a></li><li><a href="#f.-菜鸟工程师的分子划分-code">Code</a></li></ol></li>
+        <li><a href="#l.-七星堆六朝墓群">L. 七星堆六朝墓群</a><ol><li><a href="#l.-七星堆六朝墓群-approach">Approach</a></li><li><a href="#l.-七星堆六朝墓群-code">Code</a></li></ol></li>
+        <li><a href="#b.-立方和">B. 立方和</a><ol><li><a href="#b.-立方和-approach">Approach</a></li><li><a href="#b.-立方和-code">Code</a></li></ol></li>
+        <li><a href="#g.-牙签自动机">G. 牙签自动机</a><ol><li><a href="#g.-牙签自动机-approach">Approach</a></li><li><a href="#g.-牙签自动机-code">Code</a></li></ol></li>
+        <li><a href="#e.-膜法项链-easy-version">E. 膜法项链 Easy Version</a><ol><li><a href="#e.-膜法项链-easy-version-approach">Approach</a></li><li><a href="#e.-膜法项链-easy-version-complexity">Complexity</a></li></ol></li>
+        <li><a href="#e.-膜法项链-hard-version">E. 膜法项链 Hard Version</a><ol><li><a href="#e.-膜法项链-hard-version-complexity">Complexity</a></li><li><a href="#e.-膜法项链-hard-version-code">Code</a></li></ol></li>
+        <li><a href="#j.-更强的未来道具fg-c193-easy-version">J. 更强的未来道具FG-C193 Easy Version</a><ol><li><a href="#j.-更强的未来道具fg-c193-easy-version-approach">Approach</a></li><li><a href="#j.-更强的未来道具fg-c193-easy-version-complexity">Complexity</a></li></ol></li>
+        <li><a href="#j.-更强的未来道具fg-c193-hard-version">J. 更强的未来道具FG-C193 Hard Version</a><ol><li><a href="#j.-更强的未来道具fg-c193-hard-version-approach">Approach</a></li><li><a href="#j.-更强的未来道具fg-c193-hard-version-code">Code</a></li></ol></li>
+      </ol>
+    </details>
 <p><strong>Problem Designer / Porter : funer, cscyuge, Kinesis, Zeraful, ggwdwsbs</strong></p>
 <p><strong>Solution Author: Yzm007, Coca, Kinesis, sher_wu</strong></p>
-<p><strong><a href="http://10.8.128.203:7217/problemset.php?page=4" target="_blank" rel="noopener">戳我补题</a></strong></p>
+<p><strong><a href="http://10.8.128.203:7217/problemset.php?page=4" target="_blank" rel="noopener">原比赛题库（需校内网）</a></strong></p>
 <p><strong>难度排序：</strong></p>
 <p>Easy：ANM</p>
 <p>Easy-Middle：HDI</p>
 <p>Middle：CK</p>
 <p>Middle-Hard：FLBG</p>
 <p>Hard：EJ</p>
-<h3 id="a.-字符三角形">A. 字符三角形<a class="post-anchor" href="#a.-字符三角形" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="a.-字符三角形">A. 字符三角形<a class="post-anchor" href="#a.-字符三角形" aria-label="Link to this section"></a></h2>
+<h3 id="a.-字符三角形-approach">Approach<a class="post-anchor" href="#a.-字符三角形-approach" aria-label="Link to this section"></a></h3>
 <p>签到题。</p>
-</blockquote>
-<h3 id="n.-蓝桥杯爆零">N. 蓝桥杯！爆零！<a class="post-anchor" href="#n.-蓝桥杯爆零" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="n.-蓝桥杯爆零">N. 蓝桥杯！爆零！<a class="post-anchor" href="#n.-蓝桥杯爆零" aria-label="Link to this section"></a></h2>
+<h3 id="n.-蓝桥杯爆零-approach">Approach<a class="post-anchor" href="#n.-蓝桥杯爆零-approach" aria-label="Link to this section"></a></h3>
 <p>即统计积最多能被10整除几次，积中出现了几个10。 而10可以被分解成2*5，即统计n个数中共出现了几次2和5，取小即可。</p>
-</blockquote>
+<h3 id="n.-蓝桥杯爆零-code">Code<a class="post-anchor" href="#n.-蓝桥杯爆零-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">int</span> n,v,two,five;
@@ -112,14 +130,14 @@
     <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%d\n"</span>,<span class="hljs-built_in">min</span>(two,five));
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="m.-后缀自动机求回旋字符串">M. 后缀自动机求回旋字符串<a class="post-anchor" href="#m.-后缀自动机求回旋字符串" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="m.-后缀自动机求回旋字符串">M. 后缀自动机求回旋字符串<a class="post-anchor" href="#m.-后缀自动机求回旋字符串" aria-label="Link to this section"></a></h2>
+<h3 id="m.-后缀自动机求回旋字符串-approach">Approach<a class="post-anchor" href="#m.-后缀自动机求回旋字符串-approach" aria-label="Link to this section"></a></h3>
 <p>长度为奇显然为NO，考虑长度为偶，此处以长度为8的s串为例。<br>
 1 2 3 4 5 6 7 8 若此串合法，需s[1]=s[5]，s[2]=s[6]，…<br>
 考虑后挪一位得到新串2 3 4 1，发现仍需满足上式。<br>
 因此直接判断即可，可以推广到长度为2*n的情形。<br>
 事实上，如将串首尾相接形成一个环，该操作相当于重新选择环的起点，但无论执行多少次操作，当前字母仍应与其相距为n的字母相同。</p>
-</blockquote>
+<h3 id="m.-后缀自动机求回旋字符串-code">Code<a class="post-anchor" href="#m.-后缀自动机求回旋字符串-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> N=<span class="hljs-number">1e6</span>+<span class="hljs-number">10</span>;
@@ -139,10 +157,10 @@
     <span class="hljs-built_in">puts</span>(ok(len)?<span class="hljs-string">"YES"</span>:<span class="hljs-string">"NO"</span>);
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="h.-自定义排序">H. 自定义排序<a class="post-anchor" href="#h.-自定义排序" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="h.-自定义排序">H. 自定义排序<a class="post-anchor" href="#h.-自定义排序" aria-label="Link to this section"></a></h2>
+<h3 id="h.-自定义排序-approach">Approach<a class="post-anchor" href="#h.-自定义排序-approach" aria-label="Link to this section"></a></h3>
 <p>按题意排序，使用一种<span class="math inline">\(O(nlogn)\)</span>的排序方式即可通过，或使用STL。</p>
-</blockquote>
+<h3 id="h.-自定义排序-code">Code<a class="post-anchor" href="#h.-自定义排序-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> N=<span class="hljs-number">1e5</span>+<span class="hljs-number">5</span>;
@@ -167,10 +185,10 @@
     <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%d %d %d\n"</span>,e[i].a,e[i].b,e[i].c);
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="d.-爱在公元前">D. 爱在公元前<a class="post-anchor" href="#d.-爱在公元前" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="d.-爱在公元前">D. 爱在公元前<a class="post-anchor" href="#d.-爱在公元前" aria-label="Link to this section"></a></h2>
+<h3 id="d.-爱在公元前-approach">Approach<a class="post-anchor" href="#d.-爱在公元前-approach" aria-label="Link to this section"></a></h3>
 <p>考虑一个月日只可能对应一个年，且9220年02月29日合法，所以先将366个合法日期处理出来。 对于每个询问日期tmp，暴力判断366个日期哪个小于等于tmp即可。</p>
-</blockquote>
+<h3 id="d.-爱在公元前-code">Code<a class="post-anchor" href="#d.-爱在公元前-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">int</span> t,dat[]=&#123;<span class="hljs-number">0</span>,<span class="hljs-number">31</span>,<span class="hljs-number">29</span>,<span class="hljs-number">31</span>,<span class="hljs-number">30</span>,<span class="hljs-number">31</span>,<span class="hljs-number">30</span>,<span class="hljs-number">31</span>,<span class="hljs-number">31</span>,<span class="hljs-number">30</span>,<span class="hljs-number">31</span>,<span class="hljs-number">30</span>,<span class="hljs-number">31</span>&#125;;
@@ -228,10 +246,10 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="i.-oj的反作弊系统">I. OJ的反作弊系统<a class="post-anchor" href="#i.-oj的反作弊系统" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="i.-oj的反作弊系统">I. OJ的反作弊系统<a class="post-anchor" href="#i.-oj的反作弊系统" aria-label="Link to this section"></a></h2>
+<h3 id="i.-oj的反作弊系统-approach">Approach<a class="post-anchor" href="#i.-oj的反作弊系统-approach" aria-label="Link to this section"></a></h3>
 <p>按题意二分，二分的位置越界即答案不存在，或使用STL。 小于等于v的最大位置即大于v的最小位置-1。 同理，小于v的最大位置即大于等于v的最小位置-1。</p>
-</blockquote>
+<h3 id="i.-oj的反作弊系统-code">Code<a class="post-anchor" href="#i.-oj的反作弊系统-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-comment">//手写二分</span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
@@ -344,10 +362,10 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="c.-耀宗学长的图像处理课本">C. 耀宗学长的图像处理课本<a class="post-anchor" href="#c.-耀宗学长的图像处理课本" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="c.-耀宗学长的图像处理课本">C. 耀宗学长的图像处理课本<a class="post-anchor" href="#c.-耀宗学长的图像处理课本" aria-label="Link to this section"></a></h2>
+<h3 id="c.-耀宗学长的图像处理课本-approach">Approach<a class="post-anchor" href="#c.-耀宗学长的图像处理课本-approach" aria-label="Link to this section"></a></h3>
 <p>原题题号UVA297，开始出了<span class="math inline">\(dep&gt;5\)</span>的数据，向被卡这道题的参赛选手抱歉。 做法较多，可以根据实际矩形递归建树，也可以只利用树形递归建树，先序遍历这棵树。 遇见字母<span class="math inline">\(p\)</span>就向下递归4个位置，遇到字母<span class="math inline">\(f\)</span>就统计答案。</p>
-</blockquote>
+<h3 id="c.-耀宗学长的图像处理课本-code">Code<a class="post-anchor" href="#c.-耀宗学长的图像处理课本-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstring&gt;</span></span>
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> len = <span class="hljs-number">32</span>;
@@ -394,16 +412,17 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="k.-取模运算">K. 取模运算<a class="post-anchor" href="#k.-取模运算" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="k.-取模运算">K. 取模运算<a class="post-anchor" href="#k.-取模运算" aria-label="Link to this section"></a></h2>
+<h3 id="k.-取模运算-approach">Approach<a class="post-anchor" href="#k.-取模运算-approach" aria-label="Link to this section"></a></h3>
 <p>分块，优雅的暴力。<br>
 考虑最暴力的回答2询问的方式，<span class="math inline">\(tong[x]\)</span>代表<span class="math inline">\(x\)</span>的值的个数，遍历<span class="math inline">\(x, x+p, x+2p, ...,\)</span>直至上限<span class="math inline">\({10}^{5}\)</span>，累加<span class="math inline">\(tong\)</span>的值，所需次数大致为<span class="math inline">\(\frac{ {10}^{5}}{p}\)</span>。<br>
 对于<span class="math inline">\(p\geq \sqrt{ {10}^{5}}\)</span>的询问，单次所需次数不超过<span class="math inline">\(\sqrt{ {10}^{5}}\)</span>，可以接受。<br>
 对于<span class="math inline">\(p&lt;\sqrt{ {10}^{5}}\)</span>的询问，暴力显然超时，开二维数组预存所有<span class="math inline">\(p&lt; \sqrt{ {10}^{5}}\)</span>的答案，now[p][x]代表<span class="math inline">\(\%p ==x\)</span>的值的个数<span class="math inline">\((p&lt;\sqrt{ {10}^{5}},x&lt;p )\)</span>.<br>
 针对每次单点修改，及时更新tong和now数组的值。<br>
-针对每次询问，若<span class="math inline">\(p\geq \sqrt{ {10}^{5}}\)</span>，暴力统计，否则直接回答now[][x]的值。<br>
-复杂度为<span class="math inline">\(O(n\sqrt{n})\)</span>。</p>
-</blockquote>
+针对每次询问，若<span class="math inline">\(p\geq \sqrt{ {10}^{5}}\)</span>，暴力统计，否则直接回答now[][x]的值。</p>
+<h3 id="k.-取模运算-complexity">Complexity<a class="post-anchor" href="#k.-取模运算-complexity" aria-label="Link to this section"></a></h3>
+<p>复杂度为<span class="math inline">\(O(n\sqrt{n})\)</span>。</p>
+<h3 id="k.-取模运算-code">Code<a class="post-anchor" href="#k.-取模运算-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> N=<span class="hljs-number">1e5</span>+<span class="hljs-number">10</span>;
@@ -453,16 +472,15 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="f.-菜鸟工程师的分子划分">F. 菜鸟工程师的分子划分<a class="post-anchor" href="#f.-菜鸟工程师的分子划分" aria-label="Link to this section"></a></h3>
-<blockquote>
-<p>题意：<br>
-平面上有n个点，不是白点就是黑点。现在要放一条直线，使得直线一侧的白点与另一侧的黑点加起来数目最多。直线上的点可以看作位于直线的任意一侧。<br>
-思路：<br>
-首先假设直线经过两个点，否则可以移动直线使其经过两个点，并且总数不会减少。<br>
+<h2 id="f.-菜鸟工程师的分子划分">F. 菜鸟工程师的分子划分<a class="post-anchor" href="#f.-菜鸟工程师的分子划分" aria-label="Link to this section"></a></h2>
+<h3 id="f.-菜鸟工程师的分子划分-problem">Problem<a class="post-anchor" href="#f.-菜鸟工程师的分子划分-problem" aria-label="Link to this section"></a></h3>
+<p>平面上有n个点，不是白点就是黑点。现在要放一条直线，使得直线一侧的白点与另一侧的黑点加起来数目最多。直线上的点可以看作位于直线的任意一侧。</p>
+<h3 id="f.-菜鸟工程师的分子划分-approach">Approach<a class="post-anchor" href="#f.-菜鸟工程师的分子划分-approach" aria-label="Link to this section"></a></h3>
+<p>首先假设直线经过两个点，否则可以移动直线使其经过两个点，并且总数不会减少。<br>
 所以，我们可以先枚举一个基点，然后以这个点为中心。<br>
 围绕基点将其他点按照极角排序，将直线旋转，统计符合要求的点的个数。<br>
 需要注意的是，如果将所有的黑点以基点为中心做一个中心对称，则符合要求的点的个数就变成了直线一侧的点的个数。</p>
-</blockquote>
+<h3 id="f.-菜鸟工程师的分子划分-code">Code<a class="post-anchor" href="#f.-菜鸟工程师的分子划分-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;cmath&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;cstring&gt;</span></span>
@@ -537,11 +555,11 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="l.-七星堆六朝墓群">L. 七星堆六朝墓群<a class="post-anchor" href="#l.-七星堆六朝墓群" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="l.-七星堆六朝墓群">L. 七星堆六朝墓群<a class="post-anchor" href="#l.-七星堆六朝墓群" aria-label="Link to this section"></a></h2>
+<h3 id="l.-七星堆六朝墓群-approach">Approach<a class="post-anchor" href="#l.-七星堆六朝墓群-approach" aria-label="Link to this section"></a></h3>
 <p>求最大同色子矩阵，可采用悬线法或单调栈。h[j]代表当前相同值的高度，L[j]代表以h[j]的高度能移动到的最左位置，R[j]代表以h[j]的高度能移动到的最右位置，则当前枚举的等高子矩阵的面积为<span class="math inline">\((R[j]-L[j]+1)*h[j]\)</span>。</p>
-</blockquote>
 <p>①单调栈</p>
+<h3 id="l.-七星堆六朝墓群-code">Code<a class="post-anchor" href="#l.-七星堆六朝墓群-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> N=<span class="hljs-number">2e3</span>+<span class="hljs-number">10</span>;
@@ -647,14 +665,14 @@ ll ans;
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="b.-立方和">B. 立方和<a class="post-anchor" href="#b.-立方和" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="b.-立方和">B. 立方和<a class="post-anchor" href="#b.-立方和" aria-label="Link to this section"></a></h2>
+<h3 id="b.-立方和-approach">Approach<a class="post-anchor" href="#b.-立方和-approach" aria-label="Link to this section"></a></h3>
 <p>线段树经典题目，hdu4578的弱化版本。 首先考虑加与乘。<br>
 用add来表示区间内每个数通过加法操作所增加的值(就是说先加a再乘b再加c之后，这里存的数是a*b+c);<br>
 用mult来表示区间内每个数被乘以后的倍数（注意默认应当为1）。 然后再考虑立方和，在这里只解释一下平方和怎么维护，立方和原理类似。（代码中的实现为函数<code>up</code>）<br>
 例如，我要把区间<span class="math inline">\([L,R]\)</span>内每个数的值从<span class="math inline">\(x_i\)</span>变为<span class="math inline">\(x_i+p\)</span>的话,那么区间内每个数的变化量为<span class="math inline">\((x_i+p)^2-x_i^2=2x_ip+p^2\)</span>,区间平方和<span class="math inline">\(mk[2]\)</span>的变化量为<span class="math inline">\(2*mk[1]*p+(R-L+1)*p^2\)</span>.那么只需要通过加一个数就可以维护区间平方和了。<br>
 需要注意的是，由于这里使用的<span class="math inline">\(mk[1]\)</span>应当是这段区间发生区间加以前的，因而在更新是应该先更新<span class="math inline">\(mk[2]\)</span>再更新<span class="math inline">\(mk[1]\)</span>。</p>
-</blockquote>
+<h3 id="b.-立方和-code">Code<a class="post-anchor" href="#b.-立方和-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
@@ -830,12 +848,12 @@ ll ans;
         &#125;
     &#125;
 &#125;</code></pre>
-<h3 id="g.-牙签自动机">G. 牙签自动机<a class="post-anchor" href="#g.-牙签自动机" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="g.-牙签自动机">G. 牙签自动机<a class="post-anchor" href="#g.-牙签自动机" aria-label="Link to this section"></a></h2>
+<h3 id="g.-牙签自动机-approach">Approach<a class="post-anchor" href="#g.-牙签自动机-approach" aria-label="Link to this section"></a></h3>
 <p>①暴力<br>
 把一根木棍分为4等分，然后在1/4与3/4的位置做标记，表示这里有一根木棍。然后每次判断标记点的边上能不能放一根木棍。奇数轮，只能横着摆；偶数轮，只能竖着摆。比如在判断<span class="math inline">\([i,j]\)</span>点的左侧能不能摆棒子的时候，判断<span class="math inline">\([i-1,j-1],[i-1,j+1],[i-2,j]\)</span>是否被标记（多判一个点的原因是，注意第三轮，两根横棒中间没有生成竖棒），如果都没有，那么可以在<span class="math inline">\([i-1,j-2]\)</span>~<span class="math inline">\([i-1,j+2]\)</span>间摆一根棒子，并标记<span class="math inline">\([i-1,j-1],[i-1,j+1]\)</span>.<br>
 例如，开始的一根摆在了<span class="math inline">\([1998,2000]\)</span>~<span class="math inline">\([2002,2000]\)</span>，然后标记<span class="math inline">\([1999,2000],[2001,2000]\)</span>,判断<span class="math inline">\([1998,1999],[1998,2001],[1997,2000]\)</span>都没有被标记，那么可以在左边放竖棒，并标记<span class="math inline">\([1998,1999],[1998,2001]\)</span>. 程序中使用了队列来确定这到底是第几轮。</p>
-</blockquote>
+<h3 id="g.-牙签自动机-code">Code<a class="post-anchor" href="#g.-牙签自动机-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 
@@ -921,18 +939,14 @@ ll ans;
         <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%d%c"</span>,ans[now],n?<span class="hljs-string">' '</span>:<span class="hljs-string">'\n'</span>);
     &#125;
 &#125;</code></pre>
-<blockquote>
 <p>②本地模拟直接交打表后的值<br>
 将打表后的值放入mp[1030]，每次直接查询mp[i].代码仅11MB</p>
-</blockquote>
-<blockquote>
 <p>③找规律<br>
 我们针对每个图形的右上角进行分析可以发现：每一次非2的次方的数字时，右上角模块总可以被划分成三个部分，即sto[m]*2和sto[m+1]；同时，每一次为2的次方的时候，整个图形为一个外边封闭近似正方形，其内部为<span class="math inline">\(2^{2*k+1}+1\)</span>个牙签。<br>
 因此，图形的表达式为： <span class="math display">\[\left\{\begin{matrix}
 n=2^k &amp; sto[n] = 2^{(2k+1)}/3\\
 n\neq 2^k &amp; sto[n] = 2^{k} + sto[n - 2^{k}] * 2 + sto[n - 2^{k}+1] -1
 \end{matrix}\right.\]</span></p>
-</blockquote>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cmath&gt;</span></span>
@@ -997,8 +1011,8 @@ ll sto[<span class="hljs-number">1025</span>], base[<span class="hljs-number">35
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="e.-膜法项链-easy-version">E. 膜法项链 Easy Version<a class="post-anchor" href="#e.-膜法项链-easy-version" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="e.-膜法项链-easy-version">E. 膜法项链 Easy Version<a class="post-anchor" href="#e.-膜法项链-easy-version" aria-label="Link to this section"></a></h2>
+<h3 id="e.-膜法项链-easy-version-approach">Approach<a class="post-anchor" href="#e.-膜法项链-easy-version-approach" aria-label="Link to this section"></a></h3>
 <p><span class="math inline">\(n\leq2000\)</span><br>
 从0到n-1枚举第二种操作的使用次数step，<br>
 那么对于最终得到的编号为i的珍珠，<br>
@@ -1008,14 +1022,14 @@ ll sto[<span class="hljs-number">1025</span>], base[<span class="hljs-number">35
 因此只用这个区间的a[j]的最小值就是得到i的代价。<br>
 把所有i的代价相加再加上step*x就是step对应的最小代价。<br>
 注意，这个题目是一个环而不是链，这只需要将a复制一份即可。<br>
-求区间最小值有很多方法，比如单调队列。<br>
-时间复杂度 <span class="math inline">\(O(n^2)\)</span><br>
-<a href="http://10.8.128.203:7217/problem.php?id=1344" target="_blank" rel="noopener">戳我补题</a></p>
-</blockquote>
-<h3 id="e.-膜法项链-hard-version">E. 膜法项链 Hard Version<a class="post-anchor" href="#e.-膜法项链-hard-version" aria-label="Link to this section"></a></h3>
-<blockquote>
+求区间最小值有很多方法，比如单调队列。</p>
+<h3 id="e.-膜法项链-easy-version-complexity">Complexity<a class="post-anchor" href="#e.-膜法项链-easy-version-complexity" aria-label="Link to this section"></a></h3>
+<p>时间复杂度 <span class="math inline">\(O(n^2)\)</span><br>
+<a href="http://10.8.128.203:7217/problem.php?id=1344" target="_blank" rel="noopener">原评测入口（需校内网）</a> · <a href="https://www.cnblogs.com/KZNS/p/dutxs-2019.html#toc_0">KZNS 的公开参考实现（未标注版本）</a></p>
+<h2 id="e.-膜法项链-hard-version">E. 膜法项链 Hard Version<a class="post-anchor" href="#e.-膜法项链-hard-version" aria-label="Link to this section"></a></h2>
+<h3 id="e.-膜法项链-hard-version-complexity">Complexity<a class="post-anchor" href="#e.-膜法项链-hard-version-complexity" aria-label="Link to this section"></a></h3>
 <p>时间复杂度<span class="math inline">\(O(n)\)</span></p>
-</blockquote>
+<h3 id="e.-膜法项链-hard-version-code">Code<a class="post-anchor" href="#e.-膜法项链-hard-version-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">int</span> n;<span class="hljs-keyword">long</span> <span class="hljs-keyword">long</span> w;
@@ -1072,14 +1086,16 @@ ll sto[<span class="hljs-number">1025</span>], base[<span class="hljs-number">35
     &#125;
     <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%lld\n"</span>,ans);
 &#125;</code></pre>
-<h3 id="j.-更强的未来道具fg-c193-easy-version">J. 更强的未来道具FG-C193 Easy Version<a class="post-anchor" href="#j.-更强的未来道具fg-c193-easy-version" aria-label="Link to this section"></a></h3>
-<p>以每个为止判断每个对称轴会对称到哪一个位置。最后查看所有位置是否相同。<br>
-复杂度<span class="math inline">\(O(n^2)\)</span><br>
-<a href="http://10.8.128.203:7217/problem.php?id=1286" target="_blank" rel="noopener">戳我补题</a></p>
-<h3 id="j.-更强的未来道具fg-c193-hard-version">J. 更强的未来道具FG-C193 Hard Version<a class="post-anchor" href="#j.-更强的未来道具fg-c193-hard-version" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="j.-更强的未来道具fg-c193-easy-version">J. 更强的未来道具FG-C193 Easy Version<a class="post-anchor" href="#j.-更强的未来道具fg-c193-easy-version" aria-label="Link to this section"></a></h2>
+<h3 id="j.-更强的未来道具fg-c193-easy-version-approach">Approach<a class="post-anchor" href="#j.-更强的未来道具fg-c193-easy-version-approach" aria-label="Link to this section"></a></h3>
+<p>以每个为止判断每个对称轴会对称到哪一个位置。最后查看所有位置是否相同。</p>
+<h3 id="j.-更强的未来道具fg-c193-easy-version-complexity">Complexity<a class="post-anchor" href="#j.-更强的未来道具fg-c193-easy-version-complexity" aria-label="Link to this section"></a></h3>
+<p>复杂度<span class="math inline">\(O(n^2)\)</span><br>
+<a href="http://10.8.128.203:7217/problem.php?id=1286" target="_blank" rel="noopener">原评测入口（需校内网）</a> · <a href="https://www.cnblogs.com/KZNS/p/dutxs-2019.html#toc_1">KZNS 的公开参考实现（未标注版本）</a></p>
+<h2 id="j.-更强的未来道具fg-c193-hard-version">J. 更强的未来道具FG-C193 Hard Version<a class="post-anchor" href="#j.-更强的未来道具fg-c193-hard-version" aria-label="Link to this section"></a></h2>
+<h3 id="j.-更强的未来道具fg-c193-hard-version-approach">Approach<a class="post-anchor" href="#j.-更强的未来道具fg-c193-hard-version-approach" aria-label="Link to this section"></a></h3>
 <p>像manacher一样两字符中间补一个字符。然后对manacher判断的位置进行判断，不过把判断两字符是否相同改为将带权并查集合并。 复杂度<span class="math inline">\(O(n)\)</span></p>
-</blockquote>
+<h3 id="j.-更强的未来道具fg-c193-hard-version-code">Code<a class="post-anchor" href="#j.-更强的未来道具fg-c193-hard-version-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">int</span> a[<span class="hljs-number">200040</span>];
@@ -1187,8 +1203,6 @@ ll sto[<span class="hljs-number">1025</span>], base[<span class="hljs-number">35
     &#125;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

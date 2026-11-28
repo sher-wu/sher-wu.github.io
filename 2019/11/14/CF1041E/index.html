@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CF1041E</div>
+      <h1 class="title" id="cf-round-509-div.2-e.-tree-reconstruction">CF Round #509 (Div.2) E. Tree Reconstruction<a class="post-anchor" href="#cf-round-509-div.2-e.-tree-reconstruction" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -93,10 +93,20 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#cf-round-509-div.2-e.-tree-reconstruction"><span class="toc-text">CF Round #509 (Div.2) E. Tree Reconstruction</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#input"><span class="toc-text">Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#output"><span class="toc-text">Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#examples"><span class="toc-text">Examples</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#input-1"><span class="toc-text">input</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#output-1"><span class="toc-text">output</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#input-2"><span class="toc-text">input</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#output-2"><span class="toc-text">output</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#input-3"><span class="toc-text">input</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#output-3"><span class="toc-text">output</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#note"><span class="toc-text">Note</span></a></li></ol></li></ol></details>
-    <h1 id="cf-round-509-div.2-e.-tree-reconstruction">CF Round #509 (Div.2) E. Tree Reconstruction<a class="post-anchor" href="#cf-round-509-div.2-e.-tree-reconstruction" aria-label="Link to this section"></a></h1>
-<hr>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input">Input</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#examples">Examples</a><ol><li><a href="#input-1">Sample Input 1</a></li><li><a href="#output-1">Sample Output 1</a></li><li><a href="#input-2">Sample Input 2</a></li><li><a href="#output-2">Sample Output 2</a></li><li><a href="#input-3">Sample Input 3</a></li><li><a href="#output-3">Sample Output 3</a></li></ol></li>
+        <li><a href="#note">Notes</a></li>
+        <li><a href="#problem-summary">Problem Summary</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
 <p>1 second per test<br>
 Monocarp has drawn a tree (an undirected connected acyclic graph) and then has given each vertex an index. All indices are distinct numbers from 1 to n. For every edge e of this tree, Monocarp has written two numbers: the maximum indices of the vertices of the two components formed if the edge e (and only this edge) is erased from the tree.</p>
 <p>Monocarp has given you a list of n−1 pairs of numbers. He wants you to provide an example of a tree that will produce the said list if this tree exists. If such tree does not exist, say so.</p>
@@ -108,41 +118,38 @@ Monocarp has drawn a tree (an undirected connected acyclic graph) and then has g
 <p>Otherwise print "YES" (without quotes) in the first line and the edges of the tree in the next n−1 lines. Each of the last n−1 lines should contain two integers xi and yi (1≤xi,yi≤n) — vertices connected by an edge.</p>
 <p><strong>Note: The numeration of edges doesn't matter for this task. Your solution will be considered correct if your tree produces the same pairs as given in the input file (possibly reordered). That means that you can print the edges of the tree you reconstructed in any order.</strong></p>
 <h2 id="examples">Examples<a class="post-anchor" href="#examples" aria-label="Link to this section"></a></h2>
-<h3 id="input-1">input<a class="post-anchor" href="#input-1" aria-label="Link to this section"></a></h3>
+<h3 id="input-1">Sample Input 1<a class="post-anchor" href="#input-1" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-number">4</span>
 <span class="hljs-number">3</span> <span class="hljs-number">4</span>
 <span class="hljs-number">1</span> <span class="hljs-number">4</span>
 <span class="hljs-number">3</span> <span class="hljs-number">4</span></code></pre>
-<h3 id="output-1">output<a class="post-anchor" href="#output-1" aria-label="Link to this section"></a></h3>
+<h3 id="output-1">Sample Output 1<a class="post-anchor" href="#output-1" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++">YES
 <span class="hljs-number">1</span> <span class="hljs-number">3</span>
 <span class="hljs-number">3</span> <span class="hljs-number">2</span>
 <span class="hljs-number">2</span> <span class="hljs-number">4</span></code></pre>
-<h3 id="input-2">input<a class="post-anchor" href="#input-2" aria-label="Link to this section"></a></h3>
+<h3 id="input-2">Sample Input 2<a class="post-anchor" href="#input-2" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-number">3</span>
 <span class="hljs-number">1</span> <span class="hljs-number">3</span>
 <span class="hljs-number">1</span> <span class="hljs-number">3</span></code></pre>
-<h3 id="output-2">output<a class="post-anchor" href="#output-2" aria-label="Link to this section"></a></h3>
+<h3 id="output-2">Sample Output 2<a class="post-anchor" href="#output-2" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++">NO</code></pre>
-<h3 id="input-3">input<a class="post-anchor" href="#input-3" aria-label="Link to this section"></a></h3>
+<h3 id="input-3">Sample Input 3<a class="post-anchor" href="#input-3" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-number">3</span>
 <span class="hljs-number">1</span> <span class="hljs-number">2</span>
 <span class="hljs-number">2</span> <span class="hljs-number">3</span></code></pre>
-<h3 id="output-3">output<a class="post-anchor" href="#output-3" aria-label="Link to this section"></a></h3>
+<h3 id="output-3">Sample Output 3<a class="post-anchor" href="#output-3" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++">NO</code></pre>
-<h2 id="note">Note<a class="post-anchor" href="#note" aria-label="Link to this section"></a></h2>
+<h2 id="note">Notes<a class="post-anchor" href="#note" aria-label="Link to this section"></a></h2>
 <p>Possible tree from the first example. Dotted lines show edges you need to remove to get appropriate pairs.</p>
 <figure>
 <a href="https://codeforces.com/predownloaded/f1/81/f1814da1ac9aa4b5d09f17190f399b97a018ac08.png" target="_blank" rel="noopener" data-caption data-fancybox="images"><img src="https://codeforces.com/predownloaded/f1/81/f1814da1ac9aa4b5d09f17190f399b97a018ac08.png" alt></a><figcaption>Example</figcaption>
 </figure>
-<blockquote>
-<p>题意：<br>
-是说，要构建一个树，使得它砍掉每一条边时，左右的最大权值是给定的值。 例如样例1，4-2-3-1，砍第一二条边左右最大都是4&amp;3，砍第三条是4&amp;1，符合题意，然后输出每一条边的左右节点。</p>
-</blockquote>
-<blockquote>
-<p>思路：<br>
-最最最基本的，它的某一边最大一定是n，否则直接No。 如果n，x只出现了一次，那直接n，x相连即可。 如果出现了两次，那么要在n与x中间加一个比x小的数i。 如果三次。。。 那么就直接是贪心，从最小的x开始，i也从1开始递增，根据n，x出现的次数多少决定在n，x中间加多少个数（次数-1）。</p>
-</blockquote>
+<h2 id="problem-summary">Problem Summary<a class="post-anchor" href="#problem-summary" aria-label="Link to this section"></a></h2>
+<p>是说，要构建一个树，使得它砍掉每一条边时，左右的最大权值是给定的值。 例如样例1，4-2-3-1，砍第一二条边左右最大都是4&amp;3，砍第三条是4&amp;1，符合题意，然后输出每一条边的左右节点。</p>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>最最最基本的，它的某一边最大一定是n，否则直接No。 如果n，x只出现了一次，那直接n，x相连即可。 如果出现了两次，那么要在n与x中间加一个比x小的数i。 如果三次。。。 那么就直接是贪心，从最小的x开始，i也从1开始递增，根据n，x出现的次数多少决定在n，x中间加多少个数（次数-1）。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 
@@ -204,8 +211,6 @@ Monocarp has drawn a tree (an undirected connected acyclic graph) and then has g
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

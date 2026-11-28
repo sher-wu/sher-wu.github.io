@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CF346B</div>
+      <h1 class="title" id="cf346b-lucky-common-subsequence">CF346B Lucky Common Subsequence<a class="post-anchor" href="#cf346b-lucky-common-subsequence" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -93,16 +93,23 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol><li><a href="#problem">Problem</a></li><li><a href="#approach">Approach</a></li><li><a href="#complexity">Complexity</a></li><li><a href="#code">Code</a></li></ol></details>
-    <h1 id="cf346b-lucky-common-subsequence">CF346B Lucky Common Subsequence<a class="post-anchor" href="#cf346b-lucky-common-subsequence" aria-label="Link to this section"></a></h1>
-<h2 id="problem">Problem</h2>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#complexity">Complexity</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="problem">Problem<a class="post-anchor" href="#problem" aria-label="Link to this section"></a></h2>
 <p>给定字符串 <span class="math inline">\(s_1,s_2,s_3\)</span>，求 <span class="math inline">\(s_1\)</span> 和 <span class="math inline">\(s_2\)</span> 的最长公共子序列，要求该子序列不包含 <span class="math inline">\(s_3\)</span> 作为连续子串。三个字符串的长度均不超过 100。</p>
-<h2 id="approach">Approach</h2>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
 <p>在最长公共子序列的二维 DP 上多加一个 KMP 状态。<span class="math inline">\(dp[i][j][k]\)</span> 表示考虑前两个字符串各自的前 <span class="math inline">\(i,j\)</span> 个字符，且当前子序列后缀与 <span class="math inline">\(s_3\)</span> 前缀匹配长度为 <span class="math inline">\(k\)</span> 时，能得到的最长长度。</p>
 <p>可以跳过任一字符串的下一个字符；若两个字符相同，也可以把它接到子序列末尾，用 KMP 的前缀函数更新匹配长度。若匹配达到 <span class="math inline">\(|s_3|\)</span>，就不再从该状态转移。记录前驱即可还原答案。</p>
-<h2 id="complexity">Complexity</h2>
+<h2 id="complexity">Complexity<a class="post-anchor" href="#complexity" aria-label="Link to this section"></a></h2>
 <p>设三个字符串的长度分别为 <span class="math inline">\(n,m,k\)</span>。现有代码在转移时逐步回退，最坏时间上界为 <span class="math inline">\(O(nmk^2)\)</span>，DP 和前驱表的空间复杂度为 <span class="math inline">\(O(nmk)\)</span>。</p>
-<h2 id="code">Code</h2>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> maxn = <span class="hljs-number">105</span>;
@@ -191,8 +198,6 @@
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

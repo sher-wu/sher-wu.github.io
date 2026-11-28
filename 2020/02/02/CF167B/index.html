@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CF167B</div>
+      <h1 class="title" id="cf167b-wizards-and-huge-prize">CF167B Wizards and Huge Prize<a class="post-anchor" href="#cf167b-wizards-and-huge-prize" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -89,16 +89,21 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#cf167b-wizards-and-huge-prize"><span class="toc-text">CF167B Wizards and Huge Prize</span></a></li></ol></details>
-    <h1 id="cf167b-wizards-and-huge-prize">CF167B Wizards and Huge Prize<a class="post-anchor" href="#cf167b-wizards-and-huge-prize" aria-label="Link to this section"></a></h1>
-<blockquote>
-<p>题意：<br>
-  你要去 <span class="math inline">\(n(n\leq200)\)</span> 个地点比赛，顺序自定。获胜奖品有的是一个奖杯，有的是一个容量为 <span class="math inline">\(b_i\)</span> 的装奖杯的书包。开始时你有一个容量为 <span class="math inline">\(k\)</span> 的书包。每场比赛的获胜概率为 <span class="math inline">\(p_i\)</span> 。问你至少赢 <span class="math inline">\(l\)</span> 场且所有奖杯都被装入书包的概率为多少。</p>
-</blockquote>
-<blockquote>
-<p>思路：<br>
-  其实是有一个相对简单的方法的。就是由于顺序自定，那肯定优先去奖品为书包的地方比赛。先排序把送书包的放在前面，然后 <span class="math inline">\(dp[i][j][k]\)</span> 表示前 <span class="math inline">\(i\)</span> 天赢了 <span class="math inline">\(j\)</span> 把，剩余空间为 <span class="math inline">\(k\)</span> 就ok了。再者 <span class="math inline">\(n\leq200\)</span>，故 <span class="math inline">\(k\)</span> 只要计算 <span class="math inline">\(200\)</span> 以内就好。   但是开始没想到这个三维DP的做法，而是用了二维DP。<del>思路比较巧妙虽然WA了6发。</del> <span class="math inline">\(dp[i][j]\)</span> 代表送包的比赛赢了 <span class="math inline">\(i\)</span> 把，空余位置 <span class="math inline">\(j\)</span> 个。 <span class="math inline">\(win[i]\)</span> 代表不送包的比赛赢了 <span class="math inline">\(i\)</span> 局的概率。   最关键的是两者怎么实现综合考虑。送包的比赛赢了 <span class="math inline">\(i\)</span> 局以后，不送包的比赛至少需要赢 <span class="math inline">\(max(0,l-i)\)</span> 局，但又最多赢 <span class="math inline">\(j\)</span> 局。同时，<span class="math inline">\(win\)</span> 的前缀和到底要用哪一段也要考虑清楚。</p>
-</blockquote>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="problem">Problem<a class="post-anchor" href="#problem" aria-label="Link to this section"></a></h2>
+<p>你要去 <span class="math inline">\(n(n\leq200)\)</span> 个地点比赛，顺序自定。获胜奖品有的是一个奖杯，有的是一个容量为 <span class="math inline">\(b_i\)</span> 的装奖杯的书包。开始时你有一个容量为 <span class="math inline">\(k\)</span> 的书包。每场比赛的获胜概率为 <span class="math inline">\(p_i\)</span> 。问你至少赢 <span class="math inline">\(l\)</span> 场且所有奖杯都被装入书包的概率为多少。</p>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>其实是有一个相对简单的方法的。就是由于顺序自定，那肯定优先去奖品为书包的地方比赛。先排序把送书包的放在前面，然后 <span class="math inline">\(dp[i][j][k]\)</span> 表示前 <span class="math inline">\(i\)</span> 天赢了 <span class="math inline">\(j\)</span> 把，剩余空间为 <span class="math inline">\(k\)</span> 就ok了。再者 <span class="math inline">\(n\leq200\)</span>，故 <span class="math inline">\(k\)</span> 只要计算 <span class="math inline">\(200\)</span> 以内就好。</p>
+<p>但是开始没想到这个三维DP的做法，而是用了二维DP。<del>思路比较巧妙虽然WA了6发。</del> <span class="math inline">\(dp[i][j]\)</span> 代表送包的比赛赢了 <span class="math inline">\(i\)</span> 把，空余位置 <span class="math inline">\(j\)</span> 个。 <span class="math inline">\(win[i]\)</span> 代表不送包的比赛赢了 <span class="math inline">\(i\)</span> 局的概率。</p>
+<p>最关键的是两者怎么实现综合考虑。送包的比赛赢了 <span class="math inline">\(i\)</span> 局以后，不送包的比赛至少需要赢 <span class="math inline">\(max(0,l-i)\)</span> 局，但又最多赢 <span class="math inline">\(j\)</span> 局。同时，<span class="math inline">\(win\)</span> 的前缀和到底要用哪一段也要考虑清楚。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">typedef</span> <span class="hljs-keyword">long</span> <span class="hljs-keyword">long</span> ll;
@@ -184,8 +189,6 @@
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

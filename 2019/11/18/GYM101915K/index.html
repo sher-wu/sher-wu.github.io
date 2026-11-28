@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">GYM101915K</div>
+      <h1 class="title" id="gym101915k-chess-positions">GYM101915K Chess Positions<a class="post-anchor" href="#gym101915k-chess-positions" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -93,13 +93,21 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#gym101915k-chess-positions"><span class="toc-text">GYM101915K Chess Positions</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#input"><span class="toc-text">Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#output"><span class="toc-text">Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-input"><span class="toc-text">Sample Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-output"><span class="toc-text">Sample Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#note"><span class="toc-text">Note</span></a></li></ol></li></ol></details>
-    <h1 id="gym101915k-chess-positions">GYM101915K Chess Positions<a class="post-anchor" href="#gym101915k-chess-positions" aria-label="Link to this section"></a></h1>
-<hr>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
-<blockquote>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input">Input</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#sample-input">Sample Input</a></li>
+        <li><a href="#sample-output">Sample Output</a></li>
+        <li><a href="#note">Notes</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
 <p>一串01串，将其分成多个（可以为1）个区间，分别求和，要求所得的串是回文的。求总的种类数，结果对1e9+7取模</p>
-</blockquote>
 <h2 id="input">Input<a class="post-anchor" href="#input" aria-label="Link to this section"></a></h2>
 <p>The first line contains a single integer T denoting the number of test cases.</p>
 <p>Each test case consists of one line which contains the original sequence of zeros and ones.</p>
@@ -113,7 +121,7 @@
 <h2 id="sample-output">Sample Output<a class="post-anchor" href="#sample-output" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-number">4</span>
 <span class="hljs-number">8</span></code></pre>
-<h2 id="note">Note<a class="post-anchor" href="#note" aria-label="Link to this section"></a></h2>
+<h2 id="note">Notes<a class="post-anchor" href="#note" aria-label="Link to this section"></a></h2>
 <p>The ways of dividing the sequence in the second sample are:</p>
 <ol start="1001" type="1">
 <li>-&gt; 2</li>
@@ -125,10 +133,9 @@
 <p>(1)(0)(01) -&gt; 1, 0, 1</p>
 <p>(10)(0)(1) -&gt; 1, 0, 1</p>
 <p>(1)(0)(0)(1) -&gt; 1, 0, 0, 1</p>
-<blockquote>
-<p>思路：<br>
-回文数的要求就是从左和从右一样，那么从左开始和从右开始的总值一样时，就把这些值合并，再求剩下里面的回文的种类数。</p>
-</blockquote>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>回文数的要求就是从左和从右一样，那么从左开始和从右开始的总值一样时，就把这些值合并，再求剩下里面的回文的种类数。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">typedef</span> <span class="hljs-keyword">long</span> <span class="hljs-keyword">long</span> ll;
@@ -175,8 +182,6 @@
     &#125;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

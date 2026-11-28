@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CF1272F</div>
+      <h1 class="title" id="cf1272f-two-bracket-sequences">CF1272F Two Bracket Sequences<a class="post-anchor" href="#cf1272f-two-bracket-sequences" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -89,25 +89,24 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#cf1272f-two-bracket-sequences"><span class="toc-text">CF1272F Two Bracket Sequences</span></a></li></ol></details>
-    <h1 id="cf1272f-two-bracket-sequences">CF1272F Two Bracket Sequences<a class="post-anchor" href="#cf1272f-two-bracket-sequences" aria-label="Link to this section"></a></h1>
-<blockquote>
-<p>题意：<br>
-  求一个最短的合法的由 <code>(</code> 和 <code>)</code> 构成的字符串，且两个给定的由 <code>(</code> 和 <code>)</code> 构成的字符串是它的子序列。<span class="math inline">\((length&lt;=200)\)</span></p>
-</blockquote>
-<blockquote>
-<p>思路：<br>
-  合法就是指要先有 <code>(</code> 再有 <code>)</code> ，并且 <code>(</code> 和 <code>)</code> 数量相同。那么根据数据范围，可以考虑使用DP，并且在记录字符串长度的同时，还要记录 <code>(</code> 的数量。</p>
-</blockquote>
-<center>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="problem">Problem<a class="post-anchor" href="#problem" aria-label="Link to this section"></a></h2>
+<p>求一个最短的合法的由 <code>(</code> 和 <code>)</code> 构成的字符串，且两个给定的由 <code>(</code> 和 <code>)</code> 构成的字符串是它的子序列。<span class="math inline">\((length&lt;=200)\)</span></p>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>合法就是指要先有 <code>(</code> 再有 <code>)</code> ，并且 <code>(</code> 和 <code>)</code> 数量相同。那么根据数据范围，可以考虑使用DP，并且在记录字符串长度的同时，还要记录 <code>(</code> 的数量。</p>
 <p>dp[i][j][k]表示考虑到第一个字符串的第<code>i</code>个字符(前<code>i-1</code>个已经考虑完了)，<code>j</code>类似。<br>
 k表示求出的<strong>前缀</strong>字符串中 <code>(</code> 比 <code>)</code> 多多少 ( <span class="math inline">\(k\geq0\)</span> ，不然字符串不合法)。<br>
 其值为还需要添加的<strong>后缀</strong>字符串的字符数。</p>
-</center>
-<blockquote>
-<p>  那么递推式也就是判断一下当前这个字符是否和生成字符串里的字符相同就行了。<br>
-  为了减小复杂度，用了记忆化搜索。</p>
-</blockquote>
+<p>那么递推式也就是判断一下当前这个字符是否和生成字符串里的字符相同就行了。</p>
+<p>为了减小复杂度，用了记忆化搜索。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstring&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
@@ -153,8 +152,6 @@ k表示求出的<strong>前缀</strong>字符串中 <code>(</code> 比 <code>)</
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

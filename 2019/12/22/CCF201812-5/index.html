@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CCF201812-5</div>
+      <h1 class="title" id="ccf201812-5-管道清洁">CCF201812-5 管道清洁<a class="post-anchor" href="#ccf201812-5-管道清洁" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -93,14 +93,43 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#ccf201812-5-管道清洁"><span class="toc-text">CCF201812-5 管道清洁</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-4-in-total"><span class="toc-text">Sample (4 in Total)</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#sample-input"><span class="toc-text">Sample Input</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#sample-output"><span class="toc-text">Sample Output</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#explaination"><span class="toc-text">Explaination</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#solution"><span class="toc-text">Solution</span></a></li></ol></li></ol></details>
-    <h1 id="ccf201812-5-管道清洁">CCF201812-5 管道清洁<a class="post-anchor" href="#ccf201812-5-管道清洁" aria-label="Link to this section"></a></h1>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
-<p><a href="http://118.190.20.162/RequireFile.do?fid=RGJRJMgB" target="_blank" rel="noopener" data-caption data-fancybox="images"><img src="http://118.190.20.162/RequireFile.do?fid=RGJRJMgB" alt></a></p>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input-format">Input</a></li>
+        <li><a href="#output-format">Output</a></li>
+        <li><a href="#sample-4-in-total">Examples</a><ol><li><a href="#sample-input">Sample Input</a></li><li><a href="#sample-output">Sample Output</a></li></ol></li>
+        <li><a href="#explaination">Sample Explanation</a></li>
+        <li><a href="#subtasks">Subtasks</a></li>
+        <li><a href="#solution">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
+<p class="writeup-note">题面、样例说明和子任务据<a href="https://blog.csdn.net/tigerisland45/article/details/119855382">题面截图（tigerisland45，CSDN）</a>转录整理，部分表述有所简化。<a href="https://ccf-csp-project.github.io/CSP-Project-with-MkDocs/problem/15/5/">CSP Project 题目索引</a>保留了旧题库入口（T84）。</p>
+<p>Ajef 的实验室里有一套需要清理的管道网络，可用一个有 <var>n</var> 个节点、<var>m</var> 条边的有向图表示。机器人 Njoh’f 要从 1 号节点出发，清理所有需要清理的管道，最后回到 1 号节点。</p>
+<table>
+  <caption>管道类型与允许经过的次数</caption>
+  <thead><tr><th scope="col">类型</th><th scope="col">次数</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">A</th><td>至少一次，可以重复</td></tr>
+    <tr><th scope="row">B</th><td>恰好一次</td></tr>
+    <tr><th scope="row">C</th><td>可以不走，也可以重复</td></tr>
+    <tr><th scope="row">D</th><td>最多一次</td></tr>
+  </tbody>
+</table>
+<p>机器人经过一条需要清理的管道时，就会把它清理干净。管道只能沿指定方向通行。忽略方向后，由 A、B 类管道及其端点构成的子图是连通的，并且包含 1 号节点。</p>
+<p>每经过一条管道，机器人就消耗 <var>E</var> 个包子。先判断能否在这些限制下清理完所有 A、B 类管道；若能，求最少消耗的包子数。</p>
 <p><span class="math display">\[
 n\leq 200,m\leq 500
 \]</span></p>
-<h2 id="sample-4-in-total">Sample (4 in Total)<a class="post-anchor" href="#sample-4-in-total" aria-label="Link to this section"></a></h2>
+<h2 id="input-format">Input<a class="post-anchor" href="#input-format" aria-label="Link to this section"></a></h2>
+<p>从标准输入读入。第一行是三个非负整数 <var>T</var>、<var>S</var>、<var>E</var>，分别表示数据组数、测试点编号和每次通行的包子消耗。评测数据保证 <var>T</var> = 10，且 <var>E</var> 为 0 或 1；同一测试点的各组数据共用 <var>E</var>。</p>
+<p>接下来有 <var>T</var> 组数据。每组先给出两个正整数 <var>n</var>、<var>m</var>；节点编号为 1 到 <var>n</var>。随后 <var>m</var> 行各给出两个正整数 <var>u</var>、<var>v</var> 和一个大写字母 <var>t</var>，相邻项用一个空格分隔，表示一条从 <var>u</var> 指向 <var>v</var>、类型为 <var>t</var> 的管道。保证 1 ≤ <var>u</var>, <var>v</var> ≤ <var>n</var>，类型为 A、B、C 或 D。允许出现重边和自环。</p>
+<h2 id="output-format">Output<a class="post-anchor" href="#output-format" aria-label="Link to this section"></a></h2>
+<p>向标准输出写 <var>T</var> 行，每组输出一个整数。成功时输出最少消耗的包子数；无解时输出 <code>-1</code>（见样例）。因此 <var>E</var> = 0 时仍要判断是否有解：有解输出 0，无解输出 <code>-1</code>。</p>
+<h2 id="sample-4-in-total">Examples<a class="post-anchor" href="#sample-4-in-total" aria-label="Link to this section"></a></h2>
 <h3 id="sample-input">Sample Input<a class="post-anchor" href="#sample-input" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs js"><span class="hljs-number">3</span> <span class="hljs-number">0</span> <span class="hljs-number">1</span>
 <span class="hljs-number">4</span> <span class="hljs-number">4</span>
@@ -128,29 +157,49 @@ n\leq 200,m\leq 500
 <pre><code class="hljs js"><span class="hljs-number">4</span>
 <span class="hljs-number">-1</span>
 <span class="hljs-number">8</span></code></pre>
-<h2 id="explaination">Explaination<a class="post-anchor" href="#explaination" aria-label="Link to this section"></a></h2>
-<p><a href="http://118.190.20.162/RequireFile.do?fid=Q3hFjtT5" target="_blank" rel="noopener" data-caption data-fancybox="images"><img src="http://118.190.20.162/RequireFile.do?fid=Q3hFjtT5" alt></a></p>
-<h2 id="solution">Solution<a class="post-anchor" href="#solution" aria-label="Link to this section"></a></h2>
-<blockquote>
+<h2 id="explaination">Sample Explanation<a class="post-anchor" href="#explaination" aria-label="Link to this section"></a></h2>
+<ol>
+  <li>第一组沿 <code>1 → 2 → 3 → 4 → 1</code> 走一圈，四步完成清洁。</li>
+  <li>第二组必须从节点 2 走两条不同的必经分支，但回到节点 1 的唯一管道 <code>3 → 1</code> 是 D 型，只能经过一次，因此无解。</li>
+  <li>第三组的 <code>3 → 1</code> 可以重复。截图给出的八步路线是 <code>1 → 2 → 3 → 1 → 5 → 2 → 4 → 3 → 1</code>。</li>
+</ol>
+<h2 id="subtasks">Subtasks<a class="post-anchor" href="#subtasks" aria-label="Link to this section"></a></h2>
+<table>
+  <caption>各测试点的数据规模和限制</caption>
+  <thead>
+    <tr><th scope="col">测试点 <var>S</var></th><th scope="col"><var>n</var></th><th scope="col"><var>m</var></th><th scope="col">允许的边类型</th><th scope="col">其他限制</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">1、2</th><td>5</td><td>15</td><td>ABCD</td><td>无</td></tr>
+    <tr><th scope="row">3、4</th><td>10</td><td>30</td><td>ABCD</td><td>无</td></tr>
+    <tr><th scope="row">5–8</th><td>200</td><td>500</td><td>ABCD</td><td>A、B 类边合计不超过 10 条</td></tr>
+    <tr><th scope="row">9–12</th><td>200</td><td>500</td><td>ABCD</td><td>A、B 类边合计不超过 15 条</td></tr>
+    <tr><th scope="row">13、14</th><td>200</td><td>500</td><td>A</td><td>无</td></tr>
+    <tr><th scope="row">15、16</th><td>200</td><td>500</td><td>B</td><td>无</td></tr>
+    <tr><th scope="row">17、18</th><td>200</td><td>500</td><td>AB</td><td>无</td></tr>
+    <tr><th scope="row">19、20</th><td>200</td><td>500</td><td>AC</td><td>无</td></tr>
+    <tr><th scope="row">21、22</th><td>200</td><td>500</td><td>BD</td><td>无</td></tr>
+    <tr><th scope="row">23–25</th><td>200</td><td>500</td><td>ABCD</td><td>无</td></tr>
+  </tbody>
+</table>
+<p><var>S</var> 为奇数时，<var>E</var> = 1；<var>S</var> 为偶数时，<var>E</var> = 0。</p>
+<h2 id="solution">Approach<a class="post-anchor" href="#solution" aria-label="Link to this section"></a></h2>
 <p>从1开始到1结束，说明走的路径是一（多）个环。<br>
 看成无向图后只走A和B时图是连通的，说明这个环可以不用过1。（即<strong>无源汇</strong>）<br>
 然后分析四种有向边，需要被清理说明下界是1，不需要就是0；可以被多次走过说明上界是INF，不可以就是1。（即要求图的<strong>可行流</strong>）<br>
 然后可能要吃包子，综合一下就是求无源汇可行费用流了。</p>
-</blockquote>
-<blockquote>
 <p>通过是否满流判断是否有解；通过费用流的cost来记录最小花费。</p>
-</blockquote>
+<p class="writeup-note"><strong>补充参考：</strong><a href="https://www.cnblogs.com/GarrettWale/p/11441918.html">Garrett_Wale 的公开题解：最小费用最大流</a>。先为必经管道预留一次通行，将每个节点因此产生的流量缺口接到超级源汇，再用最小费用流补齐。辅助边不能全部满足则无解，否则把预留通行的费用加回。下面保留原博客的代码。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> maxn = <span class="hljs-number">210</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> INF = <span class="hljs-number">1e9</span>+<span class="hljs-number">7</span>;
 <span class="hljs-keyword">typedef</span> <span class="hljs-keyword">long</span> <span class="hljs-keyword">long</span> ll;
 <span class="hljs-keyword">int</span> le,ri,cnt,sum,val;</code></pre>
-<blockquote>
 <p>val为包子，0/1；cnt为每条边均流最小流时的流量标量和，sum为虚拟源点总流出流量。即1-&gt;2 A,2-&gt;3 A时，sum为1，cnt为2</p>
-</blockquote>
 <details>
-<p><summary>黑盒(费用流实现)</summary></p>
+<summary>黑盒(费用流实现)</summary>
 <pre><code class="hljs c++"><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">MCMF</span>&#123;</span>
     <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">Edge</span>&#123;</span>
         <span class="hljs-keyword">int</span> from,to,cap,cost;
@@ -230,7 +279,7 @@ n\leq 200,m\leq 500
 &#125;NF;</code></pre>
 </details>
 <details>
-<p><summary>主程序</summary></p>
+<summary>主程序</summary>
 <pre><code class="hljs c++"><span class="hljs-function"><span class="hljs-keyword">inline</span> <span class="hljs-keyword">int</span> <span class="hljs-title">read</span><span class="hljs-params">()</span>
 </span>&#123;
     <span class="hljs-keyword">int</span> x=<span class="hljs-number">0</span>;<span class="hljs-comment">//f;</span>
@@ -293,8 +342,6 @@ n\leq 200,m\leq 500
 &#125;</code></pre>
 </details>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

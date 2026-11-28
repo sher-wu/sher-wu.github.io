@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">20191221-题解2</div>
+      <h1 class="title" id="大连理工大学程序设计竞赛2019届新生赛">大连理工大学程序设计竞赛2019届新生赛<a class="post-anchor" href="#大连理工大学程序设计竞赛2019届新生赛" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -78,13 +78,24 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#大连理工大学程序设计竞赛2019届新生赛"><span class="toc-text">大连理工大学程序设计竞赛2019届新生赛</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#a-电玩城之战"><span class="toc-text">A 电玩城之战</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#b-双子塔"><span class="toc-text">B 双子塔</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#c-植树造林"><span class="toc-text">C 植树造林</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#d-日语课堂"><span class="toc-text">D 日语课堂</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#e-仙女矩阵"><span class="toc-text">E 仙女矩阵</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#f-数数"><span class="toc-text">F 数数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#g-简单数学题"><span class="toc-text">G 简单数学题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#h-妍静的数据结构"><span class="toc-text">H 妍静的数据结构</span></a></li></ol></li></ol></li></ol></details>
-    <h1 id="大连理工大学程序设计竞赛2019届新生赛">大连理工大学程序设计竞赛2019届新生赛<a class="post-anchor" href="#大连理工大学程序设计竞赛2019届新生赛" aria-label="Link to this section"></a></h1>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#a-电玩城之战">A 电玩城之战</a><ol><li><a href="#a-电玩城之战-approach">Approach</a></li><li><a href="#a-电玩城之战-code">Code</a></li></ol></li>
+        <li><a href="#b-双子塔">B 双子塔</a><ol><li><a href="#b-双子塔-approach">Approach</a></li><li><a href="#b-双子塔-code">Code</a></li></ol></li>
+        <li><a href="#c-植树造林">C 植树造林</a><ol><li><a href="#c-植树造林-approach">Approach</a></li><li><a href="#c-植树造林-code">Code</a></li></ol></li>
+        <li><a href="#d-日语课堂">D 日语课堂</a><ol><li><a href="#d-日语课堂-approach">Approach</a></li><li><a href="#d-日语课堂-code">Code</a></li></ol></li>
+        <li><a href="#e-仙女矩阵">E 仙女矩阵</a><ol><li><a href="#e-仙女矩阵-approach">Approach</a></li><li><a href="#e-仙女矩阵-code">Code</a></li></ol></li>
+        <li><a href="#f-数数">F 数数</a><ol><li><a href="#f-数数-code">Code</a></li></ol></li>
+        <li><a href="#g-简单数学题">G 简单数学题</a><ol><li><a href="#g-简单数学题-approach">Approach</a></li><li><a href="#g-简单数学题-code">Code</a></li></ol></li>
+        <li><a href="#h-妍静的数据结构">H 妍静的数据结构</a><ol><li><a href="#h-妍静的数据结构-approach">Approach</a></li><li><a href="#h-妍静的数据结构-code">Code</a></li></ol></li>
+      </ol>
+    </details>
 <p><strong>Problem Designer : 出水当风 yzm007 Kinesis King_of_Dark coca NaCNer Dickwyz huxiaotaostasy</strong></p>
-<h3 id="a-电玩城之战">A 电玩城之战<a class="post-anchor" href="#a-电玩城之战" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="a-电玩城之战">A 电玩城之战<a class="post-anchor" href="#a-电玩城之战" aria-label="Link to this section"></a></h2>
+<h3 id="a-电玩城之战-approach">Approach<a class="post-anchor" href="#a-电玩城之战-approach" aria-label="Link to this section"></a></h3>
 <p>因为能回本，所以根据<span class="math inline">\(a_i\)</span>从小到大排序，当<span class="math inline">\(a_i\)</span>相同时比较<span class="math inline">\(b_i\)</span>,<span class="math inline">\(b_i\)</span>越大的越靠前，排完序后按顺序逐个打就好</p>
-</blockquote>
+<h3 id="a-电玩城之战-code">Code<a class="post-anchor" href="#a-电玩城之战-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> N=<span class="hljs-number">105</span>,mxs=<span class="hljs-number">1e9</span>,mxv=<span class="hljs-number">1e7</span>;
@@ -120,12 +131,10 @@
     <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%d\n"</span>,ans);
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="b-双子塔">B 双子塔<a class="post-anchor" href="#b-双子塔" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="b-双子塔">B 双子塔<a class="post-anchor" href="#b-双子塔" aria-label="Link to this section"></a></h2>
+<h3 id="b-双子塔-approach">Approach<a class="post-anchor" href="#b-双子塔-approach" aria-label="Link to this section"></a></h3>
 <p><span class="math inline">\(dp[i][j]\)</span>代表前<code>i</code>个积木搭建起来的两个塔，第一个塔的高度减掉第二个塔的值为<code>j</code>，所能得到的双子塔的高度之和。<br>
 转移方程有三个情况</p>
-</blockquote>
-<blockquote>
 <ul>
 <li><span class="math inline">\(dp[i][j]=dp[i-1][j]\)</span> 不放积木<br>
 </li>
@@ -133,10 +142,8 @@
 </li>
 <li><span class="math inline">\(dp[i][j]=\max(dp[i][j],dp[i-1][j+h[i]]+h[i])\)</span> 将积木放第二个塔</li>
 </ul>
-</blockquote>
-<blockquote>
 <p>因为数据大且转移方程仅跟前一项有关所以使用滚动数组进行了优化</p>
-</blockquote>
+<h3 id="b-双子塔-code">Code<a class="post-anchor" href="#b-双子塔-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 
@@ -190,10 +197,10 @@
     <span class="hljs-comment">//printf("running time:%Lf\n", (long double)(ends - start) / CLOCKS_PER_SEC);</span>
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="c-植树造林">C 植树造林<a class="post-anchor" href="#c-植树造林" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="c-植树造林">C 植树造林<a class="post-anchor" href="#c-植树造林" aria-label="Link to this section"></a></h2>
+<h3 id="c-植树造林-approach">Approach<a class="post-anchor" href="#c-植树造林-approach" aria-label="Link to this section"></a></h3>
 <p>题意其实就是一株小草只能吸收周围横坐标纵坐标与它绝对值之差都小于等于2的格子，在循环遍历时，对于每一株小草，求出它附近满足条件的土地营养值之和就可以了，然后按照答案要求输出。</p>
-</blockquote>
+<h3 id="c-植树造林-code">Code<a class="post-anchor" href="#c-植树造林-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> maxn = <span class="hljs-number">500</span>;
@@ -223,18 +230,16 @@
         <span class="hljs-built_in">cout</span> &lt;&lt; <span class="hljs-built_in">endl</span>;
     &#125;
 &#125;</code></pre>
-<h3 id="d-日语课堂">D 日语课堂<a class="post-anchor" href="#d-日语课堂" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="d-日语课堂">D 日语课堂<a class="post-anchor" href="#d-日语课堂" aria-label="Link to this section"></a></h2>
+<h3 id="d-日语课堂-approach">Approach<a class="post-anchor" href="#d-日语课堂-approach" aria-label="Link to this section"></a></h3>
 <p>这是一个签到模拟题。<br>
 你只需要将英文、日文的每个月份、每个时间的标签分别存在一个数组中即时查找即可（共四个数组）。</p>
-</blockquote>
+<h3 id="d-日语课堂-code">Code<a class="post-anchor" href="#d-日语课堂-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-built_in">string</span> weekEnglish[] = &#123;<span class="hljs-string">"Monday"</span>, <span class="hljs-string">"Tuesday"</span>, <span class="hljs-string">"Wednesday"</span>, <span class="hljs-string">"Thursday"</span>, <span class="hljs-string">"Friday"</span>, <span class="hljs-string">"Saturday"</span>, <span class="hljs-string">"Sunday"</span>&#125;;
 <span class="hljs-built_in">string</span> weekJapanese[] = &#123;<span class="hljs-string">"getsuyoubi"</span>, <span class="hljs-string">"kayoubi"</span>, <span class="hljs-string">"suiyoubi"</span>, <span class="hljs-string">"mokuyoubi"</span>, <span class="hljs-string">"kinnyoubi"</span>, <span class="hljs-string">"toyoubi"</span>, <span class="hljs-string">"nichiyoubi"</span>&#125;;
 <span class="hljs-built_in">string</span> hourJapanese[] = &#123;<span class="hljs-string">""</span>, <span class="hljs-string">"ichiji"</span>, <span class="hljs-string">"niji"</span>, <span class="hljs-string">"sannji"</span>, <span class="hljs-string">"yoji"</span>, <span class="hljs-string">"goji"</span>, <span class="hljs-string">"rokuji"</span>, <span class="hljs-string">"shichiji"</span>, <span class="hljs-string">"hachiji"</span>, <span class="hljs-string">"kuji"</span>, <span class="hljs-string">"jyuuji"</span>, <span class="hljs-string">"jyuuichiji"</span>, <span class="hljs-string">"jyuuniji"</span>&#125;;
 <span class="hljs-built_in">string</span> minJapanese[] = &#123;<span class="hljs-string">""</span>, <span class="hljs-string">"jyuugofunn"</span>, <span class="hljs-string">"sannjyuppunn"</span>, <span class="hljs-string">"yonnjyuugofunn"</span>&#125;;</code></pre>
-<blockquote>
 <p>因为数据量比较小，因此只需要遍历查询并对比每个字符串就可以。</p>
-</blockquote>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstring&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
@@ -296,20 +301,16 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="e-仙女矩阵">E 仙女矩阵<a class="post-anchor" href="#e-仙女矩阵" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="e-仙女矩阵">E 仙女矩阵<a class="post-anchor" href="#e-仙女矩阵" aria-label="Link to this section"></a></h2>
+<h3 id="e-仙女矩阵-approach">Approach<a class="post-anchor" href="#e-仙女矩阵-approach" aria-label="Link to this section"></a></h3>
 <p>只要满足：</p>
-</blockquote>
-<blockquote>
 <ul>
 <li>从起点到终点横奇偶性不发生变化</li>
 <li>纵轴奇偶性不发生变化</li>
 </ul>
-</blockquote>
-<blockquote>
 <p>就能到达<br>
 考虑数据范围，使用前缀和，O(n)预处理，O(1)回复询问，时间复杂度O(N+Q)。</p>
-</blockquote>
+<h3 id="e-仙女矩阵-code">Code<a class="post-anchor" href="#e-仙女矩阵-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
  
@@ -342,7 +343,8 @@
     &#125;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
-<h3 id="f-数数">F 数数<a class="post-anchor" href="#f-数数" aria-label="Link to this section"></a></h3>
+<h2 id="f-数数">F 数数<a class="post-anchor" href="#f-数数" aria-label="Link to this section"></a></h2>
+<h3 id="f-数数-code">Code<a class="post-anchor" href="#f-数数-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;algorithm&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
@@ -362,7 +364,8 @@
         &#125;
     &#125;<span class="hljs-keyword">while</span> (c != EOF);
 &#125;</code></pre>
-<h3 id="g-简单数学题">G 简单数学题<a class="post-anchor" href="#g-简单数学题" aria-label="Link to this section"></a></h3>
+<h2 id="g-简单数学题">G 简单数学题<a class="post-anchor" href="#g-简单数学题" aria-label="Link to this section"></a></h2>
+<h3 id="g-简单数学题-approach">Approach<a class="post-anchor" href="#g-简单数学题-approach" aria-label="Link to this section"></a></h3>
 <p><span class="math display">\[
 3f(n)f(2n+1)=f(2n)(1+3f(n)),f(2n)&lt;5f(n)\ \ \ ①\\
 3f(n)f(2n+1)-3f(n)f(2n)=f(2n)&lt;5f(n)\\
@@ -374,6 +377,7 @@ f(2n+1)-f(2n)=1\\
 <li><p>奇数项=偶数项+1</p></li>
 <li><p>偶数项 <span class="math inline">\(f(x)=3 * f(x / 2)\)</span></p></li>
 </ul>
+<h3 id="g-简单数学题-code">Code<a class="post-anchor" href="#g-简单数学题-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;iostream&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;cstdio&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;algorithm&gt;</span></span>
@@ -408,11 +412,11 @@ ll n;
         <span class="hljs-built_in">printf</span>(<span class="hljs-string">"%lld\n"</span>, calc(n));
     &#125;
 &#125;</code></pre>
-<h3 id="h-妍静的数据结构">H 妍静的数据结构<a class="post-anchor" href="#h-妍静的数据结构" aria-label="Link to this section"></a></h3>
-<blockquote>
+<h2 id="h-妍静的数据结构">H 妍静的数据结构<a class="post-anchor" href="#h-妍静的数据结构" aria-label="Link to this section"></a></h2>
+<h3 id="h-妍静的数据结构-approach">Approach<a class="post-anchor" href="#h-妍静的数据结构-approach" aria-label="Link to this section"></a></h3>
 <p>图的直径默认为，两点间最短距离最长的那个<br>
 答案是图的直径+1</p>
-</blockquote>
+<h3 id="h-妍静的数据结构-code">Code<a class="post-anchor" href="#h-妍静的数据结构-code" aria-label="Link to this section"></a></h3>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-meta">#<span class="hljs-meta-keyword">ifdef</span> LOCAL</span>
@@ -496,8 +500,6 @@ ll n;
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

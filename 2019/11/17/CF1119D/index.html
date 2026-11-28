@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">CF1119D</div>
+      <h1 class="title" id="cf1119d-frets-on-fire">CF1119D Frets On Fire<a class="post-anchor" href="#cf1119d-frets-on-fire" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -93,10 +93,19 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#cf1119d-frets-on-fire"><span class="toc-text">CF1119D Frets On Fire</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#input"><span class="toc-text">Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#output"><span class="toc-text">Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#examples"><span class="toc-text">Examples</span></a></li></ol></li></ol></details>
-    <h1 id="cf1119d-frets-on-fire">CF1119D Frets On Fire<a class="post-anchor" href="#cf1119d-frets-on-fire" aria-label="Link to this section"></a></h1>
-<hr>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input">Input</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#problem-summary">Problem Summary</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
 <p>Miyako came to the flea kingdom with a ukulele. She became good friends with local flea residents and played beautiful music for them every day.</p>
 <p>In return, the fleas made a bigger ukulele for her: it has n strings, and each string has (1018+1) frets numerated from 0 to 1018. The fleas use the array s1,s2,…,sn to describe the ukulele's tuning, that is, the pitch of the j-th fret on the i-th string is the integer si+j.</p>
 <p>Miyako is about to leave the kingdom, but the fleas hope that Miyako will answer some last questions for them.</p>
@@ -128,13 +137,10 @@ output
 <span class="hljs-number">0</span> <span class="hljs-number">1000000000000000000</span>
 output
 <span class="hljs-number">2</span> <span class="hljs-number">1500000000000000000</span></code></pre>
-<blockquote>
-<p>题意：<br>
-有n个以ai开头，依次+1的数列，问在每个数列中去li~ri项，总共有多少不相同的项</p>
-</blockquote>
-<blockquote>
-<p>思路：<br>
-li与ri怎么取并没有意义，只有长度才有意义。<br>
+<h2 id="problem-summary">Problem Summary<a class="post-anchor" href="#problem-summary" aria-label="Link to this section"></a></h2>
+<p>有n个以ai开头，依次+1的数列，问在每个数列中去li~ri项，总共有多少不相同的项</p>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>li与ri怎么取并没有意义，只有长度才有意义。<br>
 排序后求差，当长度-1&gt;=两相邻数之差时,小的数将没有贡献。<br>
 Ⅰ 用离散化的方法，对差排序后对其进行叠加及保存(dxr用的&lt;1&gt;，且省去了离散化）<br>
 Ⅱ &lt;1&gt; c[i] = b[i] + c[i-1] (b是差的排序数组）<br>
@@ -142,7 +148,7 @@ li与ri怎么取并没有意义，只有长度才有意义。<br>
 Ⅱ &lt;2&gt; ans[num[i]]=ans[num[i-1]]+tot<em>(num[i]-num[i-1]) (tot当前仍有贡献的数的个数)，用rec[i]来保存)<br>
     out[k]=ans[num[pos]]+(res[num[pos]])*(len-num[pos])<br>
     所求 = num[i]的总贡献+(len-num[i])间有效数个数</em>长度</p>
-</blockquote>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <p>DXR &lt;1&gt; :</p>
 <pre><code class="hljs c++"><span class="hljs-comment">//总的来说，就是差大于len的，都有贡献，小于len的全体，有c[i]的贡献</span>
 <span class="hljs-comment">//有一个极大的好处，就是没有用到离散化的知识点</span>
@@ -335,8 +341,6 @@ ll out[maxn];
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">P3128</div>
+      <h1 class="title" id="p3128-usaco15dec-最大流">P3128 [USACO15DEC] 最大流<a class="post-anchor" href="#p3128-usaco15dec-最大流" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -89,10 +89,19 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#p3128-usaco15dec-最大流"><span class="toc-text">P3128 [USACO15DEC] 最大流</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#input"><span class="toc-text">Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#output"><span class="toc-text">Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-input"><span class="toc-text">Sample Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-output"><span class="toc-text">Sample Output</span></a></li></ol></li></ol></details>
-    <h1 id="p3128-usaco15dec-最大流">P3128 [USACO15DEC] 最大流<a class="post-anchor" href="#p3128-usaco15dec-最大流" aria-label="Link to this section"></a></h1>
-<hr>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input">Input</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#sample-input">Sample Input</a></li>
+        <li><a href="#sample-output">Sample Output</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
 <p>Farmer John给他的牛棚的 <span class="math inline">\(N(2\leq N\leq50,000)\)</span> 个隔间之间安装了<span class="math inline">\(N-1\)</span>根管道，隔间编号从<span class="math inline">\(1\)</span>到<span class="math inline">\(N\)</span>。所有隔间都被管道连通了。</p>
 <p>FJ有<span class="math inline">\(K(1\leq K\leq100,000)\)</span>条运输牛奶的路线，第i条路线从隔间<span class="math inline">\(s_i\)</span>运输到隔间<span class="math inline">\(t_i\)</span>。一条运输路线会给它的两个端点处的隔间以及中间途径的所有隔间带来一个单位的运输压力，你需要计算压力最大的隔间的压力是多少。</p>
 <h2 id="input">Input<a class="post-anchor" href="#input" aria-label="Link to this section"></a></h2>
@@ -119,12 +128,12 @@ The next <code>K</code> lines each contain two integers <code>s</code> and <code
 <span class="hljs-number">3</span> <span class="hljs-number">4</span></code></pre>
 <h2 id="sample-output">Sample Output<a class="post-anchor" href="#sample-output" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-number">9</span></code></pre>
-<blockquote>
-<p>思路：<br>
-  N个节点构成了一棵树，然后在树上的边有流量，给定一条路线，其所经过的边流量都+1.<br>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>N个节点构成了一棵树，然后在树上的边有流量，给定一条路线，其所经过的边流量都+1.<br>
   典型的含边权的树上差分。根据树上差分思想，把边的流量保存在儿子节点上，当从u到v有一条路线时，只跟u到v上所有的边有关系，而跟lca(u,v)到根的边全都无关。因而flow[u]++,flow[v]++,flow[lca(u,v)]-=2.<br>
   全部加完后，用一次DFS即可。</p>
-</blockquote>
+<p id="review" class="writeup-note"><strong>整理注：</strong>题面统计的是经过的节点（含两个端点），原来的思路段落写的是边上的流量。这里保留当时的文字和代码，仅记录两处表述的差别，不复核实现。</p>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span><span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">typedef</span> <span class="hljs-keyword">long</span> <span class="hljs-keyword">long</span> ll;
@@ -209,8 +218,6 @@ The next <code>K</code> lines each contain two integers <code>s</code> and <code
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

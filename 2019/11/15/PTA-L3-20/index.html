@@ -18,8 +18,8 @@
         <summary><span class="iconfont icon-menu-" aria-hidden="true"></span>Menu</summary>
         <nav class="nav" aria-label="Mobile navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -33,8 +33,8 @@
         </div>
         <nav class="nav" aria-label="Main navigation">
           <a href="/">Home</a>
-          <a href="/writeups/">Writeups</a>
           <a href="/reports/">Reports</a>
+          <a href="/writeups/">Writeups</a>
           <a href="/about/">About</a>
           <a href="/search/">Search</a>
         </nav>
@@ -48,10 +48,10 @@
     <div id="container">
       <div class="main">
         <main id="main" class="site-main">
-<article class="post-entry">
+<article class="post-entry writeup">
     <div class="header">
       
-      <div class="title">PTA-L3-20</div>
+      <h1 class="title" id="pta-l3-20-至多删三个字符">PTA-L3-20 至多删三个字符<a class="post-anchor" href="#pta-l3-20-至多删三个字符" aria-label="Link to this section"></a></h1>
       <div class="meta">
         <span class="item">
           <span class="iconfont icon-time-circle"></span>
@@ -89,10 +89,20 @@
       <div>
       </div>
     </div>
-    <details class="post-toc"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#pta-l3-20-至多删三个字符"><span class="toc-text">PTA-L3-20 至多删三个字符</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#description"><span class="toc-text">Description</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#input"><span class="toc-text">Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#output"><span class="toc-text">Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-input"><span class="toc-text">Sample Input</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#sample-output"><span class="toc-text">Sample Output</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#hint"><span class="toc-text">Hint</span></a></li></ol></li></ol></details>
-    <h1 id="pta-l3-20-至多删三个字符">PTA-L3-20 至多删三个字符<a class="post-anchor" href="#pta-l3-20-至多删三个字符" aria-label="Link to this section"></a></h1>
-<hr>
-<h2 id="description">Description<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
+    <details class="post-toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#description">Problem</a></li>
+        <li><a href="#input">Input</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#sample-input">Sample Input</a></li>
+        <li><a href="#sample-output">Sample Output</a></li>
+        <li><a href="#hint">Notes</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#code">Code</a></li>
+      </ol>
+    </details>
+<h2 id="description">Problem<a class="post-anchor" href="#description" aria-label="Link to this section"></a></h2>
 <p>给定一个全部由小写英文字母组成的字符串，允许你至多删掉其中3个字符，结果可能有多少种不同的字符串？</p>
 <h2 id="input">Input<a class="post-anchor" href="#input" aria-label="Link to this section"></a></h2>
 <p>输入在一行中给出全部由小写英文字母组成的、长度在区间 [4, 1e6​​] 内的字符串。</p>
@@ -102,7 +112,7 @@
 <pre><code class="hljs c++">ababcc</code></pre>
 <h2 id="sample-output">Sample Output<a class="post-anchor" href="#sample-output" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-number">25</span></code></pre>
-<h2 id="hint">Hint<a class="post-anchor" href="#hint" aria-label="Link to this section"></a></h2>
+<h2 id="hint">Notes<a class="post-anchor" href="#hint" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++">删掉 <span class="hljs-number">0</span> 个字符得到 <span class="hljs-string">"ababcc"</span>。
 
 删掉 <span class="hljs-number">1</span> 个字符得到 <span class="hljs-string">"babcc"</span>, <span class="hljs-string">"aabcc"</span>, <span class="hljs-string">"abbcc"</span>, <span class="hljs-string">"abacc"</span> 和 <span class="hljs-string">"ababc"</span>。
@@ -110,15 +120,12 @@
 删掉 <span class="hljs-number">2</span> 个字符得到 <span class="hljs-string">"abcc"</span>, <span class="hljs-string">"bbcc"</span>, <span class="hljs-string">"bacc"</span>, <span class="hljs-string">"babc"</span>, <span class="hljs-string">"aacc"</span>, <span class="hljs-string">"aabc"</span>, <span class="hljs-string">"abbc"</span>, <span class="hljs-string">"abac"</span> 和 <span class="hljs-string">"abab"</span>。
 
 删掉 <span class="hljs-number">3</span> 个字符得到 <span class="hljs-string">"abc"</span>, <span class="hljs-string">"bcc"</span>, <span class="hljs-string">"acc"</span>, <span class="hljs-string">"bbc"</span>, <span class="hljs-string">"bac"</span>, <span class="hljs-string">"bab"</span>, <span class="hljs-string">"aac"</span>, <span class="hljs-string">"aab"</span>, <span class="hljs-string">"abb"</span> 和 <span class="hljs-string">"aba"</span>。</code></pre>
-<blockquote>
-<p>思路：<br>
-为了避免重复，以及枚举或者组合数在此用起来不现实，因而使用DP。<br>
+<h2 id="approach">Approach<a class="post-anchor" href="#approach" aria-label="Link to this section"></a></h2>
+<p>为了避免重复，以及枚举或者组合数在此用起来不现实，因而使用DP。<br>
 d[i][j]表示前i个字符中删除j个字符后得到的不同字符串的个数。则 d[i][j+1]+=d[i-1][j]（删除第i个字符）&amp;&amp; d[i][j]+=d[i-1][j]（不删除第i个字符）<br>
 如果只是这样转移肯定会有重复的。例如一个字符串cdabnaxy，你删除abn和删除bna后得到的字符串都是cdaxy。</p>
-</blockquote>
-<blockquote>
 <p><strong>这时候就要去重了，根据上面那个栗子可以发现对于一个字符s[i]，如果在i之前存在一个x使得s[x]==s[i]，那么删除[x,i-1]间的字符和删除[x+1,i]间的字符其实是重复的，等价的，那么d[i][j]就要减去d[x-1][j-(i-x)]，减去删除这段造成的重复串。</strong></p>
-</blockquote>
+<h2 id="code">Code<a class="post-anchor" href="#code" aria-label="Link to this section"></a></h2>
 <pre><code class="hljs c++"><span class="hljs-meta">#<span class="hljs-meta-keyword">include</span> <span class="hljs-meta-string">&lt;bits/stdc++.h&gt;</span></span>
 <span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> <span class="hljs-built_in">std</span>;
 <span class="hljs-keyword">const</span> <span class="hljs-keyword">int</span> MAX = <span class="hljs-number">1e6</span> + <span class="hljs-number">5</span>;
@@ -153,8 +160,6 @@ ll d[MAX][<span class="hljs-number">4</span>];
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 &#125;</code></pre>
 
-
-  
   <div class="post-copyright">
     <div class="auth">
       本文作者：<a href="/">sher-wu</a>

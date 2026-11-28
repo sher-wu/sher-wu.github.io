@@ -94,6 +94,47 @@
   margin-block: 1rem 1.5rem;
 }
 
+.home-intro {
+  padding: 1.25rem;
+  margin-bottom: 1.75rem;
+  border: 1px solid #e1e4e8;
+  border-radius: .3rem;
+}
+
+.home-intro h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.home-intro p {
+  margin: .75rem 0 0;
+  color: #565656;
+  line-height: 1.6;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.home-links a {
+  padding: .35rem .65rem;
+  border-radius: .3rem;
+  background: #e3f2fd;
+}
+
+.home-links a:hover {
+  background: #bbdefb;
+}
+
+#home-posts-title {
+  margin-bottom: .75rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
 .index-list a, .saved-note a, .site-pagination a {
   color: #1976d2;
   text-decoration: underline;
@@ -182,6 +223,32 @@
 
 .site-main .post-entry > .post-toc {
   margin-block: 0 1rem;
+}
+
+.writeup .header > h1.title {
+  margin-top: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.writeup .post-toc {
+  padding: .65rem .9rem;
+  border: 1px solid #e1e4e8;
+  border-radius: .3rem;
+}
+
+.writeup .post-toc ol {
+  margin-block: .4rem 0;
+}
+
+.writeup .writeup-note {
+  padding: .5rem .75rem;
+  border-left: 3px solid #90caf9;
+  background: #f7f7f7;
+}
+
+.writeup .writeup-equation {
+  text-align: center;
 }
 
 .post-toc summary, .post-entry .post-reward summary {
